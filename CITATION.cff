@@ -2,15 +2,20 @@ cff-version: 1.2.0
 message: "If you use this code or the splits, please cite the paper below."
 title: "Vision Mamba and attention-augmented Vision Mamba for solar panel soiling classification"
 authors:
-  - family-names: "Lastname"     # TODO: authors
-    given-names: "Firstname"
+  - family-names: "Hu"     
+    given-names: "Gang"
+  - family-names: "Samanci"  
+    given-names: "Sarp"
+
 license: MIT
 preferred-citation:
   type: article
   title: "Evaluating Vision Mamba and Attention-Augmented Mamba Models for Solar Panel Soiling Classification: A Comparison with CNNs and Transformers"
   authors:
-    - family-names: "Lastname"   # TODO: authors
-      given-names: "Firstname"
+    - family-names: "Hu"
+      given-names: "Gang"
+    - family-names: "Samanci"
+      given-names: "Sarp"
   journal: "Mathematics"
   year: 2027
   # TODO after acceptance: volume, issue, article number, DOI
