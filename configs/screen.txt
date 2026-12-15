@@ -1,0 +1,43 @@
+# STAGE 1 - SCREENING: 1 seed each, ranked on VALIDATION only (run with --no-test).
+# name | train.py arguments          (comment out a line with # to skip it)
+
+# ---- baselines ----
+vim_tiny          | --arch vim
+deit_tiny         | --arch timm:deit_tiny_patch16_224
+vit_small         | --arch timm:vit_small_patch16_224
+convnext_tiny     | --arch timm:convnext_tiny
+efficientnet_b0   | --arch timm:efficientnet_b0
+resnet50          | --arch timm:resnet50
+
+# ---- original sandwich (notebook design: 8 heads, zero-init, attention-only) ----
+s12-2-12-2        | --arch hybrid --schedule M12-A2-M12-A2
+
+# ---- number of attention blocks ----
+s12-1-12-1        | --arch hybrid --schedule M12-A1-M12-A1
+s12-3-12-3        | --arch hybrid --schedule M12-A3-M12-A3
+
+# ---- placement ----
+tail_24-4         | --arch hybrid --schedule M24-A4
+mid_12-4-12       | --arch hybrid --schedule M12-A4-M12
+s8-1x3            | --arch hybrid --schedule M8-A1-M8-A1-M8-A1
+s6-1x4            | --arch hybrid --schedule M6-A1-M6-A1-M6-A1-M6-A1
+s6-2x4            | --arch hybrid --schedule M6-A2-M6-A2-M6-A2-M6-A2
+s4-1x6            | --arch hybrid --schedule M4-A1-M4-A1-M4-A1-M4-A1-M4-A1-M4-A1
+s16-2-8-2         | --arch hybrid --schedule M16-A2-M8-A2
+s8-2-16-2         | --arch hybrid --schedule M8-A2-M16-A2
+
+# ---- replace instead of insert (same depth as Vim-tiny) ----
+replace_6-1x4     | --arch hybrid --mode replace --schedule M5-A1-M5-A1-M5-A1-M5-A1
+replace_12-2-12-2 | --arch hybrid --mode replace --schedule M10-A2-M10-A2
+
+# ---- block design ----
+s12-2-12-2_3heads   | --arch hybrid --schedule M12-A2-M12-A2 --num-heads 3
+s12-2-12-2_mlp      | --arch hybrid --schedule M12-A2-M12-A2 --mlp-ratio 4
+s12-2-12-2_deit     | --arch hybrid --schedule M12-A2-M12-A2 --num-heads 3 --attn-init deit
+s12-2-12-2_deit_mlp | --arch hybrid --schedule M12-A2-M12-A2 --num-heads 3 --mlp-ratio 4 --attn-init deit
+s6-1x4_deit_mlp     | --arch hybrid --schedule M6-A1-M6-A1-M6-A1-M6-A1 --num-heads 3 --mlp-ratio 4 --attn-init deit
+tail_24-4_deit_mlp  | --arch hybrid --schedule M24-A4 --num-heads 3 --mlp-ratio 4 --attn-init deit
+
+# ---- token handling / training ----
+s12-2-12-2_clsstart | --arch hybrid --schedule M12-A2-M12-A2 --cls-pos start
+s12-2-12-2_nofreeze | --arch hybrid --schedule M12-A2-M12-A2 --freeze-epochs 0

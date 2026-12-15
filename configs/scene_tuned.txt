@@ -1,0 +1,8 @@
+# Same tuned recipe, scene-aware split, 5 seeds
+vim_tiny_t        | --arch vim --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1
+deit_tiny_t       | --arch timm:deit_tiny_patch16_224 --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1
+convnext_tiny_t   | --arch timm:convnext_tiny --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1
+convnext_pico_t   | --arch timm:convnext_pico --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1
+resnet18_t        | --arch timm:resnet18 --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1
+s12-2-12-2_t      | --arch hybrid --schedule M12-A2-M12-A2 --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1
+m12-4-12_t        | --arch hybrid --schedule M12-A4-M12 --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1

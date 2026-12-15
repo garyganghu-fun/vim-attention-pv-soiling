@@ -1,0 +1,81 @@
+{
+ "run_name": "vim_tiny_combo",
+ "seed": 0,
+ "args": {
+  "data_dir": "data/data2c",
+  "split_csv": "splits/splits_2class.csv",
+  "legacy_split": false,
+  "aug": "strong",
+  "batch_size": 32,
+  "workers": 8,
+  "arch": "vim",
+  "vim_dir": "third_party/Vim/vim",
+  "vim_ckpt": "checkpoints/vim_t_midclstok_76p1acc.pth",
+  "schedule": "M12-A2-M12-A2",
+  "mode": "insert",
+  "num_heads": 8,
+  "attn_drop": 0.2,
+  "mlp_ratio": 0.0,
+  "attn_init": "zero",
+  "ls_init": 0.1,
+  "cls_pos": "middle",
+  "pool": "mean",
+  "norm_after_tail_attn": false,
+  "head_drop": 0.2,
+  "lr": 0.0002,
+  "backbone_lr_mult": 0.3,
+  "weight_decay": 0.05,
+  "freeze_epochs": 3,
+  "sched": "cosine",
+  "warmup_epochs": 2,
+  "label_smoothing": 0.1,
+  "class_weights": "auto",
+  "max_epochs": 60,
+  "patience": 20,
+  "monitor": "val_loss",
+  "precision": "16-mixed",
+  "seed": 0,
+  "out_dir": "results_screen_2class",
+  "run_name": "vim_tiny_combo",
+  "no_throughput": false,
+  "no_test": true
+ },
+ "classes": [
+  "clean",
+  "dusty"
+ ],
+ "params_M": 6.955394,
+ "best_epoch": 6,
+ "epochs_run": 27,
+ "train_time_s": 485.77311730384827,
+ "val": {
+  "acc": 0.9112426035502958,
+  "macro_f1": 0.9079420416167339,
+  "per_class": {
+   "clean": {
+    "precision": 0.9147540983606557,
+    "recall": 0.9362416107382551,
+    "f1": 0.9253731343283582,
+    "support": 298
+   },
+   "dusty": {
+    "precision": 0.905940594059406,
+    "recall": 0.8755980861244019,
+    "f1": 0.8905109489051095,
+    "support": 209
+   }
+  },
+  "confusion_matrix": [
+   [
+    279,
+    19
+   ],
+   [
+    26,
+    183
+   ]
+  ],
+  "n": 507
+ },
+ "throughput_img_s": 1063.9306808336246
+}

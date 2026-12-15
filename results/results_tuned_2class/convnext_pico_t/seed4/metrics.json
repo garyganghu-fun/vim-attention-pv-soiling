@@ -1,0 +1,110 @@
+{
+ "run_name": "convnext_pico_t",
+ "seed": 4,
+ "args": {
+  "data_dir": "data/data2c",
+  "split_csv": "splits/splits_2class.csv",
+  "legacy_split": false,
+  "aug": "basic",
+  "batch_size": 32,
+  "workers": 8,
+  "arch": "timm:convnext_pico",
+  "vim_dir": "third_party/Vim/vim",
+  "vim_ckpt": "checkpoints/vim_t_midclstok_76p1acc.pth",
+  "schedule": "M12-A2-M12-A2",
+  "mode": "insert",
+  "num_heads": 8,
+  "attn_drop": 0.2,
+  "mlp_ratio": 0.0,
+  "attn_init": "zero",
+  "ls_init": 0.1,
+  "cls_pos": "middle",
+  "pool": "mean",
+  "norm_after_tail_attn": false,
+  "head_drop": 0.2,
+  "lr": 0.0002,
+  "backbone_lr_mult": 0.3,
+  "weight_decay": 0.05,
+  "freeze_epochs": 3,
+  "sched": "cosine",
+  "warmup_epochs": 2,
+  "label_smoothing": 0.1,
+  "class_weights": "auto",
+  "max_epochs": 45,
+  "patience": 15,
+  "monitor": "val_loss",
+  "precision": "16-mixed",
+  "seed": 4,
+  "out_dir": "results_tuned_2class",
+  "run_name": "convnext_pico_t",
+  "no_throughput": false,
+  "no_test": false
+ },
+ "classes": [
+  "clean",
+  "dusty"
+ ],
+ "params_M": 8.533698,
+ "best_epoch": 9,
+ "epochs_run": 25,
+ "train_time_s": 441.35028290748596,
+ "val": {
+  "acc": 0.893491124260355,
+  "macro_f1": 0.8905580428525743,
+  "per_class": {
+   "clean": {
+    "precision": 0.9178082191780822,
+    "recall": 0.8993288590604027,
+    "f1": 0.9084745762711864,
+    "support": 298
+   },
+   "dusty": {
+    "precision": 0.8604651162790697,
+    "recall": 0.8851674641148325,
+    "f1": 0.8726415094339622,
+    "support": 209
+   }
+  },
+  "confusion_matrix": [
+   [
+    268,
+    30
+   ],
+   [
+    24,
+    185
+   ]
+  ],
+  "n": 507
+ },
+ "test": {
+  "acc": 0.9191321499013807,
+  "macro_f1": 0.9169599520623191,
+  "per_class": {
+   "clean": {
+    "precision": 0.9415807560137457,
+    "recall": 0.9194630872483222,
+    "f1": 0.9303904923599321,
+    "support": 298
+   },
+   "dusty": {
+    "precision": 0.8888888888888888,
+    "recall": 0.9186602870813397,
+    "f1": 0.9035294117647059,
+    "support": 209
+   }
+  },
+  "confusion_matrix": [
+   [
+    274,
+    24
+   ],
+   [
+    17,
+    192
+   ]
+  ],
+  "n": 507
+ },
+ "throughput_img_s": 2147.119496533388
+}

@@ -1,0 +1,81 @@
+{
+ "run_name": "deit_tiny",
+ "seed": 0,
+ "args": {
+  "data_dir": "data/data2c",
+  "split_csv": "splits/splits_2class.csv",
+  "legacy_split": false,
+  "aug": "basic",
+  "batch_size": 32,
+  "workers": 8,
+  "arch": "timm:deit_tiny_patch16_224",
+  "vim_dir": "third_party/Vim/vim",
+  "vim_ckpt": "checkpoints/vim_t_midclstok_76p1acc.pth",
+  "schedule": "M12-A2-M12-A2",
+  "mode": "insert",
+  "num_heads": 8,
+  "attn_drop": 0.2,
+  "mlp_ratio": 0.0,
+  "attn_init": "zero",
+  "ls_init": 0.1,
+  "cls_pos": "middle",
+  "pool": "mean",
+  "norm_after_tail_attn": false,
+  "head_drop": 0.2,
+  "lr": 0.0001,
+  "backbone_lr_mult": 0.1,
+  "weight_decay": 0.05,
+  "freeze_epochs": 3,
+  "sched": "none",
+  "warmup_epochs": 2,
+  "label_smoothing": 0.0,
+  "class_weights": "auto",
+  "max_epochs": 45,
+  "patience": 15,
+  "monitor": "val_loss",
+  "precision": "16-mixed",
+  "seed": 0,
+  "out_dir": "results_screen_2class",
+  "run_name": "deit_tiny",
+  "no_throughput": false,
+  "no_test": true
+ },
+ "classes": [
+  "clean",
+  "dusty"
+ ],
+ "params_M": 5.524802,
+ "best_epoch": 8,
+ "epochs_run": 24,
+ "train_time_s": 397.3148310184479,
+ "val": {
+  "acc": 0.9072978303747534,
+  "macro_f1": 0.9033874597092988,
+  "per_class": {
+   "clean": {
+    "precision": 0.9035369774919614,
+    "recall": 0.9429530201342282,
+    "f1": 0.922824302134647,
+    "support": 298
+   },
+   "dusty": {
+    "precision": 0.9132653061224489,
+    "recall": 0.8564593301435407,
+    "f1": 0.8839506172839506,
+    "support": 209
+   }
+  },
+  "confusion_matrix": [
+   [
+    281,
+    17
+   ],
+   [
+    30,
+    179
+   ]
+  ],
+  "n": 507
+ },
+ "throughput_img_s": 5567.45232133203
+}

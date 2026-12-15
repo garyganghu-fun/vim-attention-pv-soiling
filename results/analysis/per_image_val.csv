@@ -1,0 +1,508 @@
+path,label,split,group,max_sim,nn_path,nn_label,nn_same_label,acc_all,acc_convnext_femto_t,acc_convnext_pico_t,acc_convnext_tiny_t,acc_deit_tiny_t,acc_m12-4-12_mlp_t,acc_m12-4-12_t,acc_mobilenetv3_l_t,acc_resnet18_t,acc_s12-2-12-2_t,acc_vim_tiny_t,band
+clean/Imgclean_1028_0.jpg,clean,val,31,0.9052009,dusty/dustyImgdirty_709_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_1029_0.jpg,clean,val,32,0.92911094,dusty/dustyImgdirty_719_1.jpg,dusty,False,0.18,0.0,0.0,0.0,0.2,0.6,0.4,0.0,0.0,0.6,0.0,Q3
+clean/Imgclean_1030_0.jpg,clean,val,34,0.95220757,clean/Imgclean_948_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1031_0.jpg,clean,val,35,0.94665456,clean/Imgclean_948_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+clean/Imgclean_1044_0.jpg,clean,val,49,0.9420775,clean/Imgclean_787_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1048_0.jpg,clean,val,53,0.93587714,clean/Imgclean_1051_0.jpg,clean,True,0.94,1.0,1.0,1.0,1.0,0.8,0.6,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1052_0.jpg,clean,val,58,0.9281,clean/Imgclean_138_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1056_0.jpg,clean,val,62,0.9013153,clean/Imgclean_1214_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_1061_0.jpg,clean,val,68,0.98336446,clean/Imgclean_1041_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_1064_0.jpg,clean,val,71,0.86963475,clean/Imgclean_201_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_1069_0.jpg,clean,val,76,0.96933913,clean/Imgclean_113_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_1071_0.jpg,clean,val,79,0.9294175,clean/Imgclean_1045_0.jpg,clean,True,0.86,1.0,1.0,0.8,0.8,1.0,0.8,0.2,1.0,1.0,1.0,Q3
+clean/Imgclean_1082_0.jpg,clean,val,91,0.9119207,dusty/dustyImgdirty_781_1.jpg,dusty,False,0.96,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,1.0,Q2
+clean/Imgclean_108_0.jpg,clean,val,99,0.9706913,clean/Imgclean_309_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_1091_0.jpg,clean,val,101,0.93023884,clean/Imgclean_290_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1101_0.jpg,clean,val,113,0.8432856,clean/Imgclean_230_0.jpg,clean,True,0.72,1.0,1.0,0.8,0.2,0.8,0.8,0.2,0.6,1.0,0.8,Q1 least similar
+clean/Imgclean_1104_0.jpg,clean,val,116,0.8972254,clean/Imgclean_1037_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_1106_0.jpg,clean,val,118,0.89847445,clean/Imgclean_656_0.jpg,clean,True,0.18,0.0,0.2,0.0,0.4,0.0,0.2,0.2,0.0,0.4,0.4,Q2
+clean/Imgclean_1119_0.jpg,clean,val,58,0.9281,clean/Imgclean_138_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1121_0.jpg,clean,val,135,0.94574,clean/Imgclean_1163_0.jpg,clean,True,0.88,1.0,0.6,1.0,0.2,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1123_0.jpg,clean,val,137,0.83572435,clean/Imgclean_1124_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_1138_0.jpg,clean,val,153,0.8193039,clean/Imgclean_1245_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_1151_0.jpg,clean,val,168,0.9802898,clean/Imgclean_1167_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_1159_0.jpg,clean,val,176,0.8908239,clean/Imgclean_1444_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_1160_0.jpg,clean,val,178,0.6824418,clean/Imgclean_1269_0.jpg,clean,True,0.92,0.8,0.8,1.0,1.0,1.0,1.0,1.0,0.8,1.0,0.8,Q1 least similar
+clean/Imgclean_1172_0.jpg,clean,val,191,0.95230776,clean/Imgclean_900_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1173_0.jpg,clean,val,192,0.9313409,clean/Imgclean_388_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1182_0.jpg,clean,val,202,0.8315634,clean/Imgclean_251_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_1199_0.jpg,clean,val,220,0.9415586,clean/Imgclean_1223_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1204_0.jpg,clean,val,227,0.9393329,clean/Imgclean_121_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1207_0.jpg,clean,val,230,0.91440797,clean/Imgclean_138_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_1208_0.jpg,clean,val,231,0.9054835,clean/Imgclean_799_0.jpg,clean,True,0.94,1.0,1.0,1.0,0.8,1.0,1.0,1.0,0.6,1.0,1.0,Q2
+clean/Imgclean_1215_0.jpg,clean,val,239,0.9081009,clean/Imgclean_946_0.jpg,clean,True,0.82,1.0,0.8,1.0,1.0,1.0,0.8,0.2,0.4,1.0,1.0,Q2
+clean/Imgclean_1224_0.jpg,clean,val,249,0.9502974,clean/Imgclean_1299_0.jpg,clean,True,0.9,1.0,1.0,0.4,1.0,1.0,0.8,1.0,1.0,0.8,1.0,Q3
+clean/Imgclean_1248_0.jpg,clean,val,275,0.9753024,dusty/dustyImgdirty_103_1.jpg,dusty,False,0.78,1.0,1.0,0.6,0.8,0.8,0.6,1.0,1.0,0.6,0.4,Q4 most similar
+clean/Imgclean_124_0.jpg,clean,val,277,0.4435533,clean/Imgclean_0_0.jpg,clean,True,0.9,1.0,0.8,1.0,1.0,0.8,0.8,1.0,1.0,0.8,0.8,Q1 least similar
+clean/Imgclean_1258_0.jpg,clean,val,286,0.7579264,clean/Imgclean_173_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_125_0.jpg,clean,val,288,0.8400965,clean/Imgclean_1245_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_1262_0.jpg,clean,val,53,0.93587714,clean/Imgclean_1051_0.jpg,clean,True,0.94,1.0,1.0,1.0,1.0,0.8,0.6,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1268_0.jpg,clean,val,297,0.9730965,clean/Imgclean_1232_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_1272_0.jpg,clean,val,302,0.8880417,clean/Imgclean_1349_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q2
+clean/Imgclean_1273_0.jpg,clean,val,286,0.7579264,clean/Imgclean_173_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_1276_0.jpg,clean,val,306,0.7556058,clean/Imgclean_1343_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_127_0.jpg,clean,val,310,0.7656981,clean/Imgclean_1129_0.jpg,clean,True,0.32,0.2,0.4,0.6,0.2,0.2,0.6,0.0,0.0,0.4,0.6,Q1 least similar
+clean/Imgclean_1282_0.jpg,clean,val,53,0.93587714,clean/Imgclean_1051_0.jpg,clean,True,0.94,1.0,1.0,1.0,1.0,0.8,0.6,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1292_0.jpg,clean,val,325,0.8865781,dusty/dustyImgdirty_1023_1.jpg,dusty,False,0.92,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,0.4,Q2
+clean/Imgclean_1294_0(1).jpg,clean,val,202,0.8315634,clean/Imgclean_251_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_1294_0.jpg,clean,val,202,0.8315634,clean/Imgclean_251_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_1306_0.jpg,clean,val,227,0.9393329,clean/Imgclean_121_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1324_0.jpg,clean,val,369,0.9153916,clean/Imgclean_606_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_1342_0.jpg,clean,val,389,0.9287538,clean/Imgclean_1022_0.jpg,clean,True,0.96,1.0,0.8,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+clean/Imgclean_1346_0.jpg,clean,val,393,0.8860973,clean/Imgclean_1293_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_1373_0.jpg,clean,val,423,0.8682357,clean/Imgclean_473_0.jpg,clean,True,0.08,0.2,0.0,0.0,0.0,0.0,0.2,0.0,0.2,0.2,0.0,Q2
+clean/Imgclean_1379_0.jpg,clean,val,429,0.9127171,clean/Imgclean_476_0.jpg,clean,True,0.4,0.6,0.2,0.0,0.2,0.8,1.0,0.0,0.4,0.8,0.0,Q2
+clean/Imgclean_1385_0.jpg,clean,val,436,0.96191335,clean/Imgclean_492_0.jpg,clean,True,0.56,0.6,0.4,1.0,0.2,0.2,1.0,0.4,0.8,0.6,0.4,Q4 most similar
+clean/Imgclean_1392_0.jpg,clean,val,444,0.89054596,clean/Imgclean_1327_0.jpg,clean,True,0.16,0.0,0.0,0.0,0.0,0.2,0.2,0.4,0.0,0.4,0.4,Q2
+clean/Imgclean_1400_0.jpg,clean,val,454,0.7858887,clean/Imgclean_733_0.jpg,clean,True,0.96,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,0.8,Q1 least similar
+clean/Imgclean_1401_0.jpg,clean,val,455,0.84800535,clean/Imgclean_1463_0.jpg,clean,True,0.86,1.0,0.8,1.0,1.0,1.0,0.8,0.4,1.0,0.8,0.8,Q1 least similar
+clean/Imgclean_1403_0.jpg,clean,val,457,0.8231388,clean/Imgclean_1449_0.jpg,clean,True,0.64,0.6,0.4,0.4,1.0,0.8,0.8,0.2,0.8,1.0,0.4,Q1 least similar
+clean/Imgclean_1429_0.jpg,clean,val,485,0.5463933,clean/Imgclean_1357_0.jpg,clean,True,0.54,0.4,0.0,0.8,0.8,0.8,0.8,0.2,0.2,0.6,0.8,Q1 least similar
+clean/Imgclean_142_0.jpg,clean,val,486,0.9341542,clean/Imgclean_612_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_1436_0.jpg,clean,val,493,0.7079794,clean/Imgclean_1368_0.jpg,clean,True,0.88,0.8,1.0,1.0,0.6,0.8,0.6,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_1438_0.jpg,clean,val,495,0.88732266,clean/Imgclean_1430_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q2
+clean/Imgclean_143_0.jpg,clean,val,497,0.7744776,clean/Imgclean_169_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_1465_0.jpg,clean,val,525,0.87198675,clean/Imgclean_138_0.jpg,clean,True,0.44,0.2,0.2,0.6,0.0,0.6,0.8,1.0,0.0,0.4,0.6,Q2
+clean/Imgclean_146_0.jpg,clean,val,530,0.81014425,dusty/dustyImgdirty_695_1.jpg,dusty,False,0.84,0.8,0.6,1.0,1.0,1.0,1.0,0.8,0.2,1.0,1.0,Q1 least similar
+clean/Imgclean_1491_0.jpg,clean,val,455,0.80918854,clean/Imgclean_1463_0.jpg,clean,True,0.8,1.0,0.8,1.0,0.8,1.0,0.8,0.2,0.8,0.8,0.8,Q1 least similar
+clean/Imgclean_166_0.jpg,clean,val,575,0.8307487,clean/Imgclean_47_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_178_0.jpg,clean,val,588,0.9252184,clean/Imgclean_171_0.jpg,clean,True,0.8,1.0,0.8,0.6,0.8,1.0,0.6,0.4,0.8,1.0,1.0,Q3
+clean/Imgclean_181_0.jpg,clean,val,286,0.7579264,clean/Imgclean_173_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_182_0.jpg,clean,val,593,0.98444825,clean/Imgclean_1293_0(1).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_186_0.jpg,clean,val,597,0.7556773,clean/Imgclean_264_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_18_0.jpg,clean,val,601,0.4984587,dusty/dustyImgdirty_969_1.jpg,dusty,False,0.96,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_194_0.jpg,clean,val,606,0.8811707,clean/Imgclean_935_0.jpg,clean,True,0.36,0.4,0.4,0.2,0.2,0.2,0.0,0.6,0.8,0.2,0.6,Q2
+clean/Imgclean_195_0.jpg,clean,val,607,0.9446913,clean/Imgclean_394_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+clean/Imgclean_1_0.jpg,clean,val,613,0.7650275,clean/Imgclean_577_0.jpg,clean,True,0.9,0.8,1.0,1.0,0.6,1.0,1.0,0.8,1.0,0.8,1.0,Q1 least similar
+clean/Imgclean_213_0.jpg,clean,val,628,0.83970827,clean/Imgclean_1092_0.jpg,clean,True,0.96,0.8,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_218_0.jpg,clean,val,633,0.86369616,dusty/dustyImgdirty_171_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_224_0.jpg,clean,val,227,0.9393216,clean/Imgclean_121_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_227_0.jpg,clean,val,643,0.95605236,dusty/dustyImgdirty_124_1.jpg,dusty,False,0.72,1.0,0.6,0.6,1.0,0.8,0.8,0.2,1.0,0.6,0.6,Q4 most similar
+clean/Imgclean_232_0.jpg,clean,val,649,0.95994556,clean/Imgclean_1299_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_244_0.jpg,clean,val,662,0.94052094,clean/Imgclean_377_0.jpg,clean,True,0.92,0.8,1.0,1.0,0.8,1.0,1.0,1.0,1.0,0.8,0.8,Q3
+clean/Imgclean_25_0.jpg,clean,val,679,0.7106391,clean/Imgclean_442_0.jpg,clean,True,0.98,1.0,1.0,0.8,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_26_0.jpg,clean,val,690,0.9274244,clean/Imgclean_1245_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_270_0.jpg,clean,val,691,0.9250778,clean/Imgclean_871_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_271_0.jpg,clean,val,692,0.90471655,clean/Imgclean_184_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_284_0.jpg,clean,val,706,0.9249782,clean/Imgclean_780_0.jpg,clean,True,0.86,1.0,1.0,0.6,1.0,0.6,0.6,0.8,1.0,1.0,1.0,Q3
+clean/Imgclean_286_0.jpg,clean,val,708,0.86321205,clean/Imgclean_1153_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_292_0.jpg,clean,val,715,0.90788126,clean/Imgclean_46_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_295_0.jpg,clean,val,718,0.89413404,clean/Imgclean_1245_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_322_0.jpg,clean,val,749,0.8313335,clean/Imgclean_365_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_323_0.jpg,clean,val,750,0.88516235,clean/Imgclean_255_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_328_0.jpg,clean,val,755,0.8381995,clean/Imgclean_1240_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_337_0.jpg,clean,val,765,0.9105487,dusty/dustyImgdirty_308_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_345_0.jpg,clean,val,774,0.81607395,clean/Imgclean_1145_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_348_0.jpg,clean,val,777,0.8890966,clean/Imgclean_401_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_354_0.jpg,clean,val,784,0.96212196,clean/Imgclean_1256_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_363_0.jpg,clean,val,794,0.8859256,clean/Imgclean_382_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q2
+clean/Imgclean_368_0.jpg,clean,val,799,0.9187045,clean/Imgclean_139_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_370_0.jpg,clean,val,643,0.9556579,dusty/dustyImgdirty_124_1.jpg,dusty,False,0.72,1.0,0.6,0.6,1.0,1.0,0.6,0.2,1.0,0.6,0.6,Q4 most similar
+clean/Imgclean_379_0.jpg,clean,val,811,0.90998775,dusty/dustyImgdirty_151_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_390_0.jpg,clean,val,824,0.9432059,clean/Imgclean_1133_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_395_0.jpg,clean,val,829,0.95452064,clean/Imgclean_138_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_402_0.jpg,clean,val,838,0.9229976,clean/Imgclean_90_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_406_0.jpg,clean,val,842,0.6489963,clean/Imgclean_1300_0.jpg,clean,True,0.92,1.0,1.0,1.0,1.0,1.0,1.0,0.6,0.8,1.0,0.8,Q1 least similar
+clean/Imgclean_40_0.jpg,clean,val,846,0.8994994,clean/Imgclean_1136_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_420_0.jpg,clean,val,858,0.9598909,clean/Imgclean_424_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_421_0.jpg,clean,val,859,0.9763118,clean/Imgclean_424_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_426_0.jpg,clean,val,864,0.9362639,clean/Imgclean_424_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_430_0.jpg,clean,val,869,0.92715234,clean/Imgclean_1298_0(1).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_434_0.jpg,clean,val,873,0.8549587,clean/Imgclean_47_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_443_0.jpg,clean,val,883,0.91876125,clean/Imgclean_305_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_450_0.jpg,clean,val,891,0.8727257,clean/Imgclean_1247_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_452_0.jpg,clean,val,893,0.4968781,clean/Imgclean_183_0.jpg,clean,True,0.94,1.0,1.0,1.0,1.0,1.0,1.0,0.4,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_460_0.jpg,clean,val,902,0.33203828,clean/Imgclean_652_0.jpg,clean,True,0.92,1.0,1.0,0.8,1.0,1.0,1.0,0.8,0.8,1.0,0.8,Q1 least similar
+clean/Imgclean_463_0.jpg,clean,val,905,0.94514054,clean/Imgclean_470_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_464_0.jpg,clean,val,906,0.9447428,clean/Imgclean_468_0.jpg,clean,True,0.96,1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.8,1.0,1.0,Q3
+clean/Imgclean_465_0.jpg,clean,val,907,0.87779534,clean/Imgclean_473_0.jpg,clean,True,0.72,0.8,1.0,1.0,0.4,0.8,0.8,0.2,0.6,1.0,0.6,Q2
+clean/Imgclean_475_0.jpg,clean,val,918,0.9770421,clean/Imgclean_473_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_479_0.jpg,clean,val,922,0.96190226,clean/Imgclean_515_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_482_0.jpg,clean,val,926,0.92637914,dusty/dustyImgdirty_370_1.jpg,dusty,False,0.64,0.8,0.8,1.0,0.2,0.4,0.4,1.0,1.0,0.4,0.4,Q3
+clean/Imgclean_484_0.jpg,clean,val,928,0.9211187,dusty/dustyImgdirty_338_1.jpg,dusty,False,0.04,0.2,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Q2
+clean/Imgclean_489_0.jpg,clean,val,933,0.76840776,dusty/dustyImgdirty_570_1.jpg,dusty,False,0.76,0.4,1.0,0.6,0.4,0.6,1.0,1.0,0.8,0.8,1.0,Q1 least similar
+clean/Imgclean_490_0.jpg,clean,val,935,0.9590895,clean/Imgclean_853_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_494_0.jpg,clean,val,939,0.9610874,dusty/dustyImgdirty_175_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_496_0.jpg,clean,val,941,0.9766566,dusty/dustyImgdirty_308_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_516_0.jpg,clean,val,964,0.944373,dusty/dustyImgdirty_408_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_518_0.jpg,clean,val,966,0.9403088,dusty/dustyImgdirty_236_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_525_0.jpg,clean,val,974,0.8150734,dusty/dustyImgdirty_77_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_528_0.jpg,clean,val,977,0.95177525,clean/Imgclean_1006_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_52_0.jpg,clean,val,979,0.8489043,clean/Imgclean_343_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_544_0.jpg,clean,val,995,0.91125935,dusty/dustyImgdirty_268_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_547_0.jpg,clean,val,998,0.93916667,clean/Imgclean_853_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_552_0.jpg,clean,val,1004,0.9636747,clean/Imgclean_793_0.jpg,clean,True,0.96,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,Q4 most similar
+clean/Imgclean_55_0.jpg,clean,val,202,0.8315634,clean/Imgclean_251_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_562_0.jpg,clean,val,1015,0.94538814,dusty/dustyImgdirty_448_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_566_0.jpg,clean,val,1019,0.91329986,dusty/dustyImgdirty_611_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_569_0.jpg,clean,val,1022,0.6237791,dusty/dustyImgdirty_845_1.jpg,dusty,False,0.9,1.0,1.0,1.0,1.0,1.0,1.0,0.4,0.8,1.0,0.8,Q1 least similar
+clean/Imgclean_583_0.jpg,clean,val,1038,0.94872564,clean/Imgclean_998_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+clean/Imgclean_591_0.jpg,clean,val,1047,0.8302225,clean/Imgclean_675_0.jpg,clean,True,0.92,0.8,0.8,0.8,1.0,1.0,1.0,1.0,1.0,0.8,1.0,Q1 least similar
+clean/Imgclean_596_0.jpg,clean,val,1052,0.8924139,clean/Imgclean_803_0.jpg,clean,True,0.9,1.0,1.0,1.0,1.0,0.8,1.0,0.4,0.8,1.0,1.0,Q2
+clean/Imgclean_598_0.jpg,clean,val,1054,0.94229716,clean/Imgclean_597_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_599_0.jpg,clean,val,1055,0.92011416,clean/Imgclean_121_0.jpg,clean,True,0.82,0.8,1.0,1.0,1.0,1.0,1.0,0.6,0.0,1.0,0.8,Q2
+clean/Imgclean_604_0.jpg,clean,val,1062,0.9320984,dusty/dustyImgdirty_133_1.jpg,dusty,False,0.48,0.4,0.0,0.8,0.2,1.0,0.2,0.6,0.8,0.4,0.4,Q3
+clean/Imgclean_605_0.jpg,clean,val,1063,0.9202105,clean/Imgclean_523_0.jpg,clean,True,0.98,1.0,1.0,0.8,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_608_0.jpg,clean,val,1066,0.9109756,dusty/dustyImgdirty_222_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_614_0.jpg,clean,val,1073,0.9290406,dusty/dustyImgdirty_224_1.jpg,dusty,False,0.9,1.0,1.0,1.0,0.8,1.0,1.0,0.6,0.6,1.0,1.0,Q3
+clean/Imgclean_617_0.jpg,clean,val,1076,0.88881445,clean/Imgclean_473_0.jpg,clean,True,0.84,1.0,0.8,0.8,0.8,1.0,1.0,0.6,0.6,1.0,0.8,Q2
+clean/Imgclean_629_0.jpg,clean,val,1089,0.8594476,clean/Imgclean_627_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_633_0.jpg,clean,val,485,0.5173717,clean/Imgclean_1357_0.jpg,clean,True,0.72,0.4,0.8,0.8,0.8,1.0,1.0,0.6,0.2,0.8,0.8,Q1 least similar
+clean/Imgclean_639_0.jpg,clean,val,1100,0.86430794,dusty/dustyImgdirty_859_1.jpg,dusty,False,0.4,0.2,0.0,0.2,0.4,0.6,0.6,0.2,0.2,1.0,0.6,Q2
+clean/Imgclean_647_0.jpg,clean,val,1109,0.9521748,clean/Imgclean_480_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_661_0.jpg,clean,val,1125,0.9608633,clean/Imgclean_984_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_67_0.jpg,clean,val,1145,0.8945464,clean/Imgclean_1012_0.jpg,clean,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Q2
+clean/Imgclean_684_0.jpg,clean,val,1150,0.90339065,clean/Imgclean_1328_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_690_0.jpg,clean,val,1157,0.95191574,clean/Imgclean_1009_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_696_0.jpg,clean,val,1163,0.9389747,dusty/dustyImgdirty_367_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_699_0.jpg,clean,val,1166,0.8970444,clean/Imgclean_476_0.jpg,clean,True,0.98,1.0,1.0,0.8,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_720_0.jpg,clean,val,1191,0.7491925,clean/Imgclean_393_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_722_0.jpg,clean,val,1193,0.9154456,clean/Imgclean_603_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_723_0.jpg,clean,val,1194,0.88906205,dusty/dustyImgdirty_502_1.jpg,dusty,False,0.36,0.6,0.2,0.6,0.8,0.0,0.2,0.2,0.2,0.4,0.4,Q2
+clean/Imgclean_726_0.jpg,clean,val,1197,0.9053948,dusty/dustyImgdirty_307_1.jpg,dusty,False,0.76,1.0,0.6,1.0,1.0,1.0,1.0,0.4,0.2,1.0,0.4,Q2
+clean/Imgclean_727_0.jpg,clean,val,1198,0.9257585,clean/Imgclean_470_0.jpg,clean,True,0.56,0.0,0.0,0.8,0.8,1.0,0.8,0.2,0.0,1.0,1.0,Q3
+clean/Imgclean_728_0.jpg,clean,val,1199,0.920701,clean/Imgclean_603_0.jpg,clean,True,0.64,0.8,1.0,1.0,0.4,0.8,0.4,0.8,0.8,0.2,0.2,Q2
+clean/Imgclean_734_0.jpg,clean,val,1206,0.9552571,clean/Imgclean_626_0.jpg,clean,True,0.94,1.0,0.8,1.0,1.0,1.0,1.0,0.6,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_736_0.jpg,clean,val,91,0.9119207,dusty/dustyImgdirty_781_1.jpg,dusty,False,0.96,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,1.0,Q2
+clean/Imgclean_743_0.jpg,clean,val,1216,0.8673673,dusty/dustyImgdirty_466_1.jpg,dusty,False,0.86,0.8,0.8,1.0,0.8,1.0,1.0,0.6,0.8,1.0,0.8,Q2
+clean/Imgclean_751_0.jpg,clean,val,1225,0.91795194,clean/Imgclean_971_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,Q2
+clean/Imgclean_758_0.jpg,clean,val,1232,0.8475045,clean/Imgclean_733_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_759_0.jpg,clean,val,1233,0.8446526,dusty/dustyImgdirty_475_1.jpg,dusty,False,0.98,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,Q1 least similar
+clean/Imgclean_760_0.jpg,clean,val,1235,0.9380771,clean/Imgclean_724_0.jpg,clean,True,0.92,1.0,1.0,1.0,1.0,0.8,0.6,0.8,1.0,1.0,1.0,Q3
+clean/Imgclean_762_0.jpg,clean,val,168,0.9799315,clean/Imgclean_1167_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_766_0.jpg,clean,val,1241,0.85714144,clean/Imgclean_713_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_769_0.jpg,clean,val,1244,0.8784719,clean/Imgclean_603_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_770_0.jpg,clean,val,1246,0.57111984,dusty/dustyImgdirty_480_1.jpg,dusty,False,0.56,1.0,1.0,0.8,0.8,0.6,0.6,0.2,0.2,0.0,0.4,Q1 least similar
+clean/Imgclean_773_0.jpg,clean,val,1249,0.85206175,dusty/dustyImgdirty_402_1.jpg,dusty,False,0.64,0.4,0.4,0.6,0.6,0.8,0.8,1.0,0.2,0.8,0.8,Q1 least similar
+clean/Imgclean_774_0.jpg,clean,val,1250,0.67361206,clean/Imgclean_748_0.jpg,clean,True,0.98,0.8,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_779_0.jpg,clean,val,1255,0.9444667,clean/Imgclean_581_0.jpg,clean,True,0.86,0.6,1.0,0.8,1.0,0.8,1.0,0.8,0.8,1.0,0.8,Q3
+clean/Imgclean_792_0.jpg,clean,val,1270,0.8227516,dusty/dustyImgdirty_410_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_797_0.jpg,clean,val,1275,0.87193733,clean/Imgclean_955_0.jpg,clean,True,0.46,0.4,0.0,0.2,0.8,0.2,0.6,0.6,0.4,1.0,0.4,Q2
+clean/Imgclean_816_0.jpg,clean,val,62,0.9013153,clean/Imgclean_1214_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_81_0.jpg,clean,val,1301,0.98554397,clean/Imgclean_291_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_821_0.jpg,clean,val,1303,0.84874207,clean/Imgclean_996_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_83_0.jpg,clean,val,1323,0.8412509,clean/Imgclean_103_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_848_0.jpg,clean,val,1332,0.9481984,clean/Imgclean_1330_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_84_0.jpg,clean,val,1334,0.9267965,clean/Imgclean_1183_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_851_0.jpg,clean,val,1336,0.8156001,clean/Imgclean_852_0.jpg,clean,True,0.9,1.0,0.8,1.0,1.0,0.8,1.0,1.0,0.4,1.0,1.0,Q1 least similar
+clean/Imgclean_864_0.jpg,clean,val,1350,0.9661716,dusty/dustyImgdirty_653_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_86_0.jpg,clean,val,1356,0.7258117,clean/Imgclean_358_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_873_0.jpg,clean,val,1360,0.96905273,dusty/dustyImgdirty_391_1.jpg,dusty,False,0.94,1.0,1.0,1.0,0.8,1.0,1.0,0.6,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_887_0.jpg,clean,val,1375,0.9180129,clean/Imgclean_1011_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_893_0.jpg,clean,val,1382,0.8251969,clean/Imgclean_866_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_898_0.jpg,clean,val,1387,0.92712486,clean/Imgclean_853_0.jpg,clean,True,0.9,1.0,1.0,1.0,1.0,1.0,1.0,0.6,0.4,1.0,1.0,Q3
+clean/Imgclean_903_0.jpg,clean,val,1394,0.9554661,clean/Imgclean_912_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_919_0.jpg,clean,val,1411,0.8778853,clean/Imgclean_713_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/Imgclean_921_0.jpg,clean,val,1414,0.8400496,clean/Imgclean_1345_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_924_0.jpg,clean,val,1417,0.61089903,clean/Imgclean_825_0.jpg,clean,True,0.92,1.0,0.6,1.0,1.0,1.0,1.0,0.8,0.8,1.0,1.0,Q1 least similar
+clean/Imgclean_930_0.jpg,clean,val,1424,0.8838409,clean/Imgclean_894_0.jpg,clean,True,0.6,0.4,1.0,0.8,0.4,0.8,0.8,0.0,0.2,0.8,0.8,Q2
+clean/Imgclean_932_0.jpg,clean,val,1426,0.8125196,clean/Imgclean_802_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_93_0.jpg,clean,val,1434,0.9151523,clean/Imgclean_138_0.jpg,clean,True,0.64,0.8,0.8,0.8,1.0,0.6,0.6,0.4,0.4,0.4,0.6,Q2
+clean/Imgclean_942_0.jpg,clean,val,1437,0.70958483,clean/Imgclean_1220_0.jpg,clean,True,0.82,0.8,1.0,1.0,1.0,0.8,1.0,0.8,0.0,0.8,1.0,Q1 least similar
+clean/Imgclean_943_0.jpg,clean,val,1438,0.9294093,clean/Imgclean_1086_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/Imgclean_945_0.jpg,clean,val,1440,0.68198216,dusty/dustyImgdirty_568_1.jpg,dusty,False,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_947_0.jpg,clean,val,1442,0.93611544,dusty/dustyImgdirty_714_1.jpg,dusty,False,0.48,1.0,0.0,0.2,0.4,0.2,0.4,0.4,1.0,0.4,0.8,Q3
+clean/Imgclean_952_0.jpg,clean,val,1448,0.8246724,clean/Imgclean_1195_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_956_0.jpg,clean,val,1452,0.9582326,dusty/dustyImgdirty_724_1.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_962_0.jpg,clean,val,1459,0.9611242,dusty/dustyImgdirty_656_1.jpg,dusty,False,0.98,0.8,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_964_0.jpg,clean,val,1461,0.92999685,dusty/dustyImgdirty_676_1.jpg,dusty,False,0.1,0.0,0.2,0.2,0.2,0.0,0.0,0.4,0.0,0.0,0.0,Q3
+clean/Imgclean_970_0.jpg,clean,val,1468,0.9625741,clean/Imgclean_971_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/Imgclean_978_0.jpg,clean,val,1476,0.89949715,clean/Imgclean_894_0.jpg,clean,True,0.88,1.0,1.0,1.0,1.0,1.0,0.8,1.0,0.0,1.0,1.0,Q2
+clean/Imgclean_97_0.jpg,clean,val,1478,0.82313824,clean/Imgclean_1102_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+clean/Imgclean_993_0.jpg,clean,val,1493,0.94212973,clean/Imgclean_1389_0.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+clean/Imgclean_999_0.jpg,clean,val,1499,0.7879096,clean/Imgclean_741_0.jpg,clean,True,0.9,1.0,1.0,1.0,0.8,1.0,1.0,0.8,0.6,0.8,1.0,Q1 least similar
+clean/Imgclean_99_0.jpg,clean,val,1500,0.94464296,clean/Imgclean_129_0.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210917_151224.jpg,clean,val,1505,0.9876824,clean/clean20210917_151218(0).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210917_151233_4_11zon_8_11zon_38_11zon.jpg,clean,val,1509,0.96346617,clean/clean20210917_151233.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210917_151258.jpg,clean,val,1512,0.970447,clean/clean20210919_151124.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210917_151303.jpg,clean,val,1513,0.9511854,clean/clean20210919_151124.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210917_151405.jpg,clean,val,1523,0.97345465,clean/clean20210917_151404.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210917_151405_13_11zon_16_11zon.jpg,clean,val,1523,0.9742331,clean/clean20210917_151404.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210917_151452.jpg,clean,val,1533,0.9677724,clean/clean20210919_151155_12_11zon_3_11zon_52_11zon.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210917_151526.jpg,clean,val,1547,0.90477574,clean/clean20210917_151524.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/clean20210917_151527.jpg,clean,val,1548,0.9210144,clean/clean20210917_151528.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/clean20210917_151530.jpg,clean,val,1552,0.928821,clean/clean20210917_151529.jpg,clean,True,0.96,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,1.0,Q3
+clean/clean20210917_152059.jpg,clean,val,1564,0.9208089,clean/clean20210917_151224_3_11zon_37_11zon_29_11zon_26_11zon.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/clean20210917_152100.jpg,clean,val,1565,0.9099398,dusty/dusty20210916_094538_13_11zon.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/clean20210917_152100_2_11zon_22_11zon_2_11zon_12_11zon_13_11zon.jpg,clean,val,1566,0.9402696,dusty/dusty20210917_105458_41_11zon.jpg,dusty,False,0.98,0.8,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210917_152121.jpg,clean,val,1574,0.9484071,clean/clean20210917_152120.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210919_151004.jpg,clean,val,1582,0.9740566,clean/clean20210917_151218.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151038.jpg,clean,val,1589,0.9725747,clean/clean20210917_151218(0).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151103.jpg,clean,val,1598,0.96535325,clean/clean20210919_151102.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151105.jpg,clean,val,1599,0.94076645,clean/clean20210919_151742.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210919_151141.jpg,clean,val,1608,0.9760978,clean/clean20210919_151142.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151141_10_11zon_25_11zon_47_11zon.jpg,clean,val,1608,0.97433025,clean/clean20210919_151142.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151211.jpg,clean,val,1623,0.90247107,dusty/dusty20210917_105220_17_11zon.jpg,dusty,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/clean20210919_151249.jpg,clean,val,1625,0.96015316,clean/clean20210919_151248.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151254.jpg,clean,val,1629,0.9654048,clean/clean20210919_151252.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151255_4_11zon_34_11zon_32_11zon_36_11zon_22_11zon.jpg,clean,val,1631,0.9446662,clean/clean20210922_095046.jpg,clean,True,0.98,0.8,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210919_151308.jpg,clean,val,1635,0.9681508,clean/clean20210919_151311.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151309.jpg,clean,val,1635,0.9764308,clean/clean20210919_151310.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151313.jpg,clean,val,1644,0.97206724,clean/clean20210919_151312(0).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151319.jpg,clean,val,1646,0.9797904,clean/clean20210919_151320.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151323_1_11zon_10_11zon_25_11zon_7_11zon_6_11zon.jpg,clean,val,1654,0.9496185,clean/clean20210919_151321_15_11zon_2_11zon.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210919_151330(0).jpg,clean,val,1658,0.97705853,clean/clean20210919_151330.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151332_6_11zon_18_11zon.jpg,clean,val,1661,0.9429084,clean/clean20210922_094836.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210919_151343.jpg,clean,val,1668,0.9719887,clean/clean20210919_151344.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151343_13_11zon_6_11zon_9_11zon_33_11zon.jpg,clean,val,1669,0.9533497,clean/clean20210919_151348_17_11zon_46_11zon.jpg,clean,True,0.98,0.8,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151632.jpg,clean,val,1681,0.9641293,clean/clean20210919_151630.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210919_151633.jpg,clean,val,1683,0.93436235,clean/clean20210919_151630.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210919_151653.jpg,clean,val,1685,0.916015,dusty/dusty20210917_105229.jpg,dusty,False,0.24,0.2,0.2,0.6,0.2,0.2,0.6,0.4,0.0,0.0,0.0,Q2
+clean/clean20210920_171107.jpg,clean,val,1700,0.977797,clean/clean20210920_171106.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210920_171453_9_11zon_26_11zon_21_11zon_15_11zon_15_11zon.jpg,clean,val,1715,0.9222001,clean/clean20210922_094743(0).jpg,clean,True,0.98,0.8,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/clean20210920_171502.jpg,clean,val,1718,0.95353913,clean/clean20210920_171501.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210920_171531.jpg,clean,val,1726,0.9508357,clean/clean20210922_094809(0).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210920_171532.jpg,clean,val,1727,0.97013724,clean/clean20210922_094810.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210920_171556.jpg,clean,val,1735,0.9350909,clean/clean20210922_094812(0).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210920_171720.jpg,clean,val,1740,0.95026356,clean/clean20210920_171722.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_094726.jpg,clean,val,1755,0.898715,clean/clean20210917_151615.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/clean20210922_094734_8_11zon_45_11zon.jpg,clean,val,1759,0.92887366,clean/clean20210922_094743(0).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_094743.jpg,clean,val,1765,0.9236133,clean/clean20210922_095028_5_11zon_14_11zon.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+clean/clean20210922_094744.jpg,clean,val,1766,0.98844254,clean/clean20210922_094745.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094801.jpg,clean,val,1782,0.9763786,clean/clean20210922_094801(0).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094809.jpg,clean,val,1790,0.97558886,clean/clean20210922_094809(0).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094814.jpg,clean,val,1796,0.9715738,clean/clean20210922_094758.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094815(0).jpg,clean,val,1797,0.98371357,clean/clean20210922_094817.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094815.jpg,clean,val,1796,0.98109996,clean/clean20210922_094817.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094816.jpg,clean,val,1799,0.98645955,clean/clean20210922_094818.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094820(0).jpg,clean,val,1796,0.9699449,clean/clean20210922_094758.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094820.jpg,clean,val,1796,0.97201324,clean/clean20210922_094818.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094829.jpg,clean,val,1819,0.98634857,clean/clean20210922_094828.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094830(0).jpg,clean,val,1820,0.98324674,clean/clean20210922_094830.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094831.jpg,clean,val,1820,0.9708,clean/clean20210922_094830.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094835.jpg,clean,val,1831,0.9598448,clean/clean20210922_094834(0).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094839(0).jpg,clean,val,1836,0.8788691,clean/clean20210922_095046.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+clean/clean20210922_094839.jpg,clean,val,1837,0.9706654,clean/clean20210922_094838.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094840.jpg,clean,val,1839,0.9622891,clean/clean20210922_094840(0).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094852.jpg,clean,val,1852,0.92690825,clean/clean20210922_094809(0).jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_094855.jpg,clean,val,1855,0.944806,clean/clean20210922_094854.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_094900.jpg,clean,val,1862,0.9493407,clean/clean20210922_094856.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_094917.jpg,clean,val,1871,0.9715469,clean/clean20210922_094918.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094929.jpg,clean,val,1879,0.9757754,clean/clean20210922_094930.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094931.jpg,clean,val,1881,0.98829573,clean/clean20210922_094930.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_094939.jpg,clean,val,1883,0.95881116,clean/clean20210920_171443.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_095003.jpg,clean,val,1895,0.9548745,clean/clean20210922_095002.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_095003_16_11zon_33_11zon_25_11zon_23_11zon.jpg,clean,val,1896,0.93115914,clean/clean20210922_094743(0).jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,Q3
+clean/clean20210922_095013.jpg,clean,val,1904,0.9464399,clean/clean20210922_095015.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_095014.jpg,clean,val,1905,0.9640198,clean/clean20210922_095015.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_095059.jpg,clean,val,1930,0.9269779,clean/clean20210922_095057.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_095131.jpg,clean,val,1937,0.9405189,clean/clean20210922_095129.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_095131_1_11zon_8_11zon.jpg,clean,val,1937,0.9422552,clean/clean20210922_095129.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_095156.jpg,clean,val,1950,0.9460492,clean/clean20210922_095155.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_095157.jpg,clean,val,1951,0.9434669,clean/clean20210922_095155.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_095207.jpg,clean,val,1962,0.95372325,clean/clean20210920_171443.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_095207_16_11zon_40_11zon_21_11zon_25_11zon.jpg,clean,val,1962,0.9617704,clean/clean20210920_171443.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_095208.jpg,clean,val,1964,0.93810046,clean/clean20210922_095222_6_11zon_3_11zon_21_11zon.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+clean/clean20210922_095226.jpg,clean,val,1980,0.9607045,clean/clean20210922_095222_6_11zon_3_11zon_21_11zon.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_095226_10_11zon_27_11zon_35_11zon.jpg,clean,val,1980,0.9566535,clean/clean20210922_095222_6_11zon_3_11zon_21_11zon.jpg,clean,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+clean/clean20210922_095236.jpg,clean,val,1989,0.93218577,clean/clean20210922_095227.jpg,clean,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+dusty/dusty20210916_094041_1_11zon.jpg,dusty,val,2004,0.9370162,clean/clean20210922_094855_2_11zon_18_11zon_31_11zon.jpg,clean,False,0.94,1.0,1.0,1.0,1.0,1.0,1.0,0.6,0.8,1.0,1.0,Q3
+dusty/dusty20210916_094136_4_11zon.jpg,dusty,val,2007,0.97439265,dusty/dusty20210916_094142_5_11zon.jpg,dusty,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,Q4 most similar
+dusty/dusty20210916_094150_6_11zon.jpg,dusty,val,2009,0.9541244,dusty/dusty20210916_094142_5_11zon.jpg,dusty,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,Q4 most similar
+dusty/dusty20210916_094547_14_11zon.jpg,dusty,val,2016,0.9461801,dusty/dusty20210917_105313.jpg,dusty,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+dusty/dusty20210916_094611_17_11zon.jpg,dusty,val,2017,0.91715497,dusty/dusty20210916_130401_41_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dusty20210916_130205_23_11zon.jpg,dusty,val,2020,0.86127585,dusty/dusty20210916_130210_24_11zon.jpg,dusty,True,0.96,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,Q2
+dusty/dusty20210916_130430_46_11zon.jpg,dusty,val,2033,0.96134526,dusty/dusty20210916_130433_47_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_130453_54_11zon.jpg,dusty,val,2039,0.9658664,dusty/dusty20210916_130448_52_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_130834_82_11zon.jpg,dusty,val,2065,0.9742542,dusty/dusty20210916_130833_81_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_130835_83_11zon.jpg,dusty,val,2066,0.9618565,dusty/dusty20210916_130833_81_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_130929(0)_97_11zon.jpg,dusty,val,2077,0.9686924,dusty/dusty20210916_130939_110_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_130930_99_11zon.jpg,dusty,val,2079,0.97339106,dusty/dusty20210916_130931_100_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_130953_121_11zon.jpg,dusty,val,2100,0.9428019,dusty/dusty20210916_130954_122_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dusty20210916_130956_123_11zon.jpg,dusty,val,2102,0.9447055,dusty/dusty20210916_130957_124_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dusty20210916_131001(0)_128_11zon.jpg,dusty,val,2106,0.978702,dusty/dusty20210916_131003_131_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131005(0)_133_11zon.jpg,dusty,val,2110,0.9854001,dusty/dusty20210916_131005_134_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131008_137_11zon.jpg,dusty,val,2113,0.97800297,dusty/dusty20210916_131009_139_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131018_147_11zon.jpg,dusty,val,2117,0.97538656,dusty/dusty20210916_131022_153_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131020(0)(1)_149_11zon.jpg,dusty,val,2119,0.98475176,dusty/dusty20210916_131022_153_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131020(0)_150_11zon.jpg,dusty,val,2119,0.98475176,dusty/dusty20210916_131022_153_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131021_152_11zon.jpg,dusty,val,2121,0.9829509,dusty/dusty20210916_131022_153_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131025_155_11zon.jpg,dusty,val,2124,0.9694627,dusty/dusty20210916_131121.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131043(0)(1)_175_11zon.jpg,dusty,val,2139,0.9625893,dusty/dusty20210916_131046_180_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131043(0)_176_11zon.jpg,dusty,val,2139,0.9625893,dusty/dusty20210916_131046_180_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131115_208_11zon.jpg,dusty,val,2168,0.97729,dusty/dusty20210916_131117_211_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131116(0).jpg,dusty,val,2169,0.95659983,dusty/dusty20210916_131118_212_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131116(0)_209_11zon.jpg,dusty,val,2169,0.963825,dusty/dusty20210916_131118_212_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131126_219_11zon.jpg,dusty,val,2178,0.9658867,dusty/dusty20210916_131058_194_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_131126_242_11zon.jpg,dusty,val,2178,0.9658867,dusty/dusty20210916_131058_194_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210916_181304(1)_279_11zon.jpg,dusty,val,2230,0.9131374,clean/clean20210917_151202.jpg,clean,False,0.98,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,Q2
+dusty/dusty20210916_181304_280_11zon.jpg,dusty,val,2230,0.9131374,clean/clean20210917_151202.jpg,clean,False,0.98,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,Q2
+dusty/dusty20210916_181317(1)_285_11zon.jpg,dusty,val,2236,0.94457835,dusty/dusty20210916_181310_282_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dusty20210916_181317_286_11zon.jpg,dusty,val,2236,0.94457835,dusty/dusty20210916_181310_282_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dusty20210916_181430(1)_295_11zon.jpg,dusty,val,2246,0.84518844,clean/clean20210919_151348_17_11zon_46_11zon.jpg,clean,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dusty20210916_181430_296_11zon.jpg,dusty,val,2246,0.84518844,clean/clean20210919_151348_17_11zon_46_11zon.jpg,clean,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dusty20210917_104811.jpg,dusty,val,2251,0.8972745,dusty/dusty20210917_104808_302_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dusty20210917_104811_303_11zon.jpg,dusty,val,2251,0.8994939,dusty/dusty20210917_104808_302_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dusty20210917_105330_28_11zon.jpg,dusty,val,2291,0.98447865,dusty/dusty20210917_105328_26_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210917_105338.jpg,dusty,val,2292,0.9659733,dusty/dusty20210917_105211_312_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210917_105338_29_11zon.jpg,dusty,val,2292,0.9630998,dusty/dusty20210917_105211_312_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dusty20210917_105443_35_11zon(1).jpg,dusty,val,2302,0.96144086,dusty/dusty20210917_105444_36_11zon.jpg,dusty,True,0.96,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.8,Q4 most similar
+dusty/dusty20210917_105443_35_11zon.jpg,dusty,val,2302,0.96144086,dusty/dusty20210917_105444_36_11zon.jpg,dusty,True,0.96,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.8,Q4 most similar
+dusty/dusty20210917_105517_48_11zon(1).jpg,dusty,val,2314,0.9306003,dusty/dusty20210916_130448_52_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dusty20210917_105517_48_11zon.jpg,dusty,val,2314,0.9306003,dusty/dusty20210916_130448_52_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dusty20210917_105520_51_11zon(1).jpg,dusty,val,2318,0.93430614,clean/clean20210922_094747(0)_12_11zon_13_11zon_41_11zon.jpg,clean,False,0.98,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dusty20210917_105520_51_11zon.jpg,dusty,val,2318,0.93430614,clean/clean20210922_094747(0)_12_11zon_13_11zon_41_11zon.jpg,clean,False,0.98,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dusty20210917_150139_98_11zon.jpg,dusty,val,2340,0.9292498,dusty/dusty20210917_150015_91_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_1001_1.jpg,dusty,val,2346,0.90189207,dusty/dustyImgdirty_108_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_1002_1.jpg,dusty,val,2347,0.8617194,dusty/dustyImgdirty_996_1.jpg,dusty,True,0.64,0.8,0.4,0.8,0.4,0.6,0.8,0.6,0.0,1.0,1.0,Q2
+dusty/dustyImgdirty_1006_1.jpg,dusty,val,2351,0.7312214,dusty/dustyImgdirty_844_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_1008_1.jpg,dusty,val,2353,0.8561454,dusty/dustyImgdirty_41_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_1014_1.jpg,dusty,val,2360,0.8456393,dusty/dustyImgdirty_499_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_101_1.jpg,dusty,val,2366,0.82163525,dusty/dustyImgdirty_99_1.jpg,dusty,True,0.96,1.0,0.8,1.0,1.0,1.0,0.8,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_1021_1.jpg,dusty,val,2368,0.9820503,dusty/dustyImgdirty_686_1.jpg,dusty,True,0.94,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.4,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_1028_1.jpg,dusty,val,2375,0.6389276,clean/Imgclean_383_0.jpg,clean,False,0.74,0.6,0.8,0.8,0.8,0.6,0.8,0.6,1.0,0.8,0.6,Q1 least similar
+dusty/dustyImgdirty_102_1.jpg,dusty,val,2377,0.8414357,clean/Imgclean_1236_0.jpg,clean,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Q1 least similar
+dusty/dustyImgdirty_1044_1.jpg,dusty,val,2393,0.9788349,dusty/dustyImgdirty_757_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_1047_1.jpg,dusty,val,2353,0.82648605,dusty/dustyImgdirty_41_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_1048_1.jpg,dusty,val,2393,0.9849419,dusty/dustyImgdirty_757_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_1057_1.jpg,dusty,val,2407,0.967404,dusty/dustyImgdirty_1022_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_1060_1.jpg,dusty,val,2411,0.93093204,dusty/dustyImgdirty_484_1.jpg,dusty,True,0.82,1.0,1.0,0.8,0.4,0.6,0.8,1.0,1.0,0.6,1.0,Q3
+dusty/dustyImgdirty_1061_1.jpg,dusty,val,2412,0.87891287,dusty/dustyImgdirty_1010_1.jpg,dusty,True,0.28,0.2,0.2,0.6,0.8,0.2,0.0,0.2,0.0,0.4,0.2,Q2
+dusty/dustyImgdirty_115_1.jpg,dusty,val,2430,0.9370955,clean/Imgclean_1333_0.jpg,clean,False,0.94,1.0,0.8,1.0,1.0,1.0,1.0,0.8,1.0,0.8,1.0,Q3
+dusty/dustyImgdirty_116_1.jpg,dusty,val,2431,0.7548389,clean/Imgclean_1360_0.jpg,clean,False,0.88,1.0,1.0,1.0,1.0,1.0,0.8,0.6,0.6,1.0,0.8,Q1 least similar
+dusty/dustyImgdirty_121_1.jpg,dusty,val,2437,0.7546887,dusty/dustyImgdirty_595_1.jpg,dusty,True,0.3,0.0,0.0,0.0,0.4,0.8,0.6,0.0,0.6,0.4,0.2,Q1 least similar
+dusty/dustyImgdirty_127_1.jpg,dusty,val,2443,0.7344145,dusty/dustyImgdirty_1056_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_128_1.jpg,dusty,val,2444,0.9617086,clean/Imgclean_158_0.jpg,clean,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Q4 most similar
+dusty/dustyImgdirty_129_1.jpg,dusty,val,2445,0.7931282,clean/Imgclean_628_0.jpg,clean,False,0.2,0.0,0.0,0.2,0.0,0.4,0.0,0.6,0.2,0.2,0.4,Q1 least similar
+dusty/dustyImgdirty_135_1.jpg,dusty,val,2452,0.5639912,clean/Imgclean_174_0.jpg,clean,False,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.0,0.0,Q1 least similar
+dusty/dustyImgdirty_139_1.jpg,dusty,val,2456,0.8352487,dusty/dusty20210916_130838_85_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_13_1.jpg,dusty,val,2393,0.9849419,dusty/dustyImgdirty_757_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_140_1.jpg,dusty,val,2458,0.87365526,dusty/dustyImgdirty_909_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_141_1.jpg,dusty,val,2459,0.85751134,clean/Imgclean_234_0.jpg,clean,False,0.94,1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.6,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_145_1.jpg,dusty,val,2463,0.8668802,dusty/dustyImgdirty_194_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_149_1.jpg,dusty,val,2393,0.9851249,dusty/dustyImgdirty_757_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_168_1.jpg,dusty,val,2488,0.9224048,dusty/dustyImgdirty_986_1.jpg,dusty,True,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.0,0.0,0.0,Q2
+dusty/dustyImgdirty_169_1.jpg,dusty,val,2489,0.84496695,dusty/dusty20210916_094101_2_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_176_1.jpg,dusty,val,2497,0.9337286,clean/Imgclean_561_0.jpg,clean,False,0.9,0.8,1.0,1.0,1.0,1.0,1.0,0.8,0.6,1.0,0.8,Q3
+dusty/dustyImgdirty_179_1.jpg,dusty,val,2500,0.86906946,clean/Imgclean_478_0.jpg,clean,False,0.96,1.0,1.0,0.8,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_181_1.jpg,dusty,val,2503,0.94061625,dusty/dustyImgdirty_172_1.jpg,dusty,True,0.94,1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.6,1.0,1.0,Q3
+dusty/dustyImgdirty_182_1.jpg,dusty,val,2504,0.93262506,dusty/dustyImgdirty_175_1.jpg,dusty,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_190_1.jpg,dusty,val,2513,0.9871316,dusty/dustyImgdirty_995_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_198_1.jpg,dusty,val,2521,0.9794628,dusty/dustyImgdirty_757_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_207_1.jpg,dusty,val,2532,0.8208027,clean/Imgclean_1327_0.jpg,clean,False,0.92,1.0,1.0,1.0,1.0,0.8,1.0,0.8,0.8,0.8,1.0,Q1 least similar
+dusty/dustyImgdirty_211_1.jpg,dusty,val,2537,0.8850853,dusty/dustyImgdirty_212_1.jpg,dusty,True,0.64,1.0,0.8,0.8,0.8,0.4,0.6,0.6,0.0,0.6,0.8,Q2
+dusty/dustyImgdirty_213_1.jpg,dusty,val,2539,0.6825076,clean/Imgclean_1452_0.jpg,clean,False,0.66,1.0,0.6,0.4,0.6,0.8,0.6,0.8,0.4,0.6,0.8,Q1 least similar
+dusty/dustyImgdirty_220_1.jpg,dusty,val,2443,0.7344145,dusty/dustyImgdirty_1056_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_230_1.jpg,dusty,val,2558,0.9237323,clean/Imgclean_894_0.jpg,clean,False,0.64,0.8,1.0,0.6,0.6,0.4,0.6,0.4,1.0,0.8,0.2,Q3
+dusty/dustyImgdirty_241_1.jpg,dusty,val,2570,0.9213833,clean/Imgclean_625_0.jpg,clean,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_247_1.jpg,dusty,val,2576,0.90016264,clean/Imgclean_522_0.jpg,clean,False,0.96,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_249_1.jpg,dusty,val,2578,0.8921964,clean/Imgclean_527_0.jpg,clean,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_258_1.jpg,dusty,val,2588,0.94165653,dusty/dustyImgdirty_370_1.jpg,dusty,True,0.84,1.0,1.0,1.0,0.8,1.0,0.8,0.8,0.4,0.6,1.0,Q3
+dusty/dustyImgdirty_261_1.jpg,dusty,val,2592,0.9449473,clean/Imgclean_989_0.jpg,clean,False,0.64,1.0,1.0,1.0,1.0,0.4,0.8,0.2,0.4,0.6,0.0,Q3
+dusty/dustyImgdirty_270_1.jpg,dusty,val,2602,0.92364955,clean/Imgclean_290_0.jpg,clean,False,0.06,0.0,0.0,0.0,0.0,0.0,0.0,0.4,0.0,0.2,0.0,Q3
+dusty/dustyImgdirty_272_1.jpg,dusty,val,2604,0.8996142,clean/Imgclean_1007_0.jpg,clean,False,0.08,0.0,0.0,0.2,0.0,0.0,0.0,0.2,0.4,0.0,0.0,Q2
+dusty/dustyImgdirty_287_1.jpg,dusty,val,2620,0.79286784,clean/Imgclean_476_0.jpg,clean,False,0.94,0.8,0.8,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_297_1.jpg,dusty,val,2631,0.90135926,dusty/dustyImgdirty_448_1.jpg,dusty,True,0.38,0.2,0.6,0.8,0.0,0.6,0.0,0.8,0.0,0.4,0.4,Q2
+dusty/dustyImgdirty_301_1.jpg,dusty,val,2637,0.9266924,clean/Imgclean_712_0.jpg,clean,False,0.2,0.0,0.2,0.0,0.0,0.6,0.0,0.0,0.2,0.6,0.4,Q3
+dusty/dustyImgdirty_302_1.jpg,dusty,val,2638,0.92006886,dusty/dustyImgdirty_303_1.jpg,dusty,True,0.74,0.8,1.0,1.0,0.6,1.0,0.8,0.8,0.2,1.0,0.2,Q2
+dusty/dustyImgdirty_304_1.jpg,dusty,val,2640,0.9141165,dusty/dustyImgdirty_296_1.jpg,dusty,True,0.34,0.0,0.0,0.2,0.4,0.6,0.4,0.8,0.2,0.4,0.4,Q2
+dusty/dustyImgdirty_315_1.jpg,dusty,val,2652,0.6964667,dusty/dustyImgdirty_602_1.jpg,dusty,True,0.96,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_333_1.jpg,dusty,val,2672,0.8233581,clean/Imgclean_789_0.jpg,clean,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_33_1.jpg,dusty,val,2353,0.8586503,dusty/dustyImgdirty_41_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_356_1.jpg,dusty,val,2697,0.94841576,dusty/dustyImgdirty_367_1.jpg,dusty,True,0.8,1.0,1.0,0.6,1.0,0.8,0.4,1.0,0.8,0.8,0.6,Q3
+dusty/dustyImgdirty_359_1.jpg,dusty,val,2700,0.95725894,clean/Imgclean_706_0.jpg,clean,False,0.96,1.0,1.0,1.0,0.6,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_364_1.jpg,dusty,val,2706,0.907903,clean/Imgclean_718_0.jpg,clean,False,0.82,0.6,1.0,0.8,1.0,1.0,1.0,0.4,0.8,0.8,0.8,Q2
+dusty/dustyImgdirty_365_1.jpg,dusty,val,2707,0.93564934,clean/Imgclean_642_0.jpg,clean,False,0.2,0.0,0.0,0.0,0.0,0.6,0.2,0.6,0.0,0.2,0.4,Q3
+dusty/dustyImgdirty_368_1.jpg,dusty,val,2710,0.8353905,dusty/dustyImgdirty_580_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_374_1.jpg,dusty,val,2717,0.9619833,clean/Imgclean_638_0.jpg,clean,False,0.02,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Q4 most similar
+dusty/dustyImgdirty_375_1.jpg,dusty,val,2718,0.9407649,clean/Imgclean_637_0.jpg,clean,False,0.88,1.0,1.0,0.8,1.0,0.6,0.8,0.8,1.0,0.8,1.0,Q3
+dusty/dustyImgdirty_377_1.jpg,dusty,val,2720,0.94912165,dusty/dustyImgdirty_280_1.jpg,dusty,True,0.72,1.0,1.0,0.8,0.8,0.4,0.4,0.8,0.8,0.6,0.6,Q3
+dusty/dustyImgdirty_407_1.jpg,dusty,val,2754,0.6514628,clean/Imgclean_809_0.jpg,clean,False,0.88,1.0,1.0,1.0,1.0,0.8,1.0,0.4,0.6,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_411_1.jpg,dusty,val,2759,0.8472797,clean/Imgclean_658_0.jpg,clean,False,0.82,1.0,1.0,1.0,1.0,0.8,0.4,0.8,0.6,1.0,0.6,Q1 least similar
+dusty/dustyImgdirty_412_1.jpg,dusty,val,2754,0.6514628,clean/Imgclean_809_0.jpg,clean,False,0.88,1.0,1.0,1.0,1.0,0.8,1.0,0.4,0.6,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_425_1.jpg,dusty,val,2774,0.92979085,clean/Imgclean_812_0.jpg,clean,False,0.78,0.4,0.6,0.6,1.0,1.0,1.0,0.6,0.6,1.0,1.0,Q3
+dusty/dustyImgdirty_43_1.jpg,dusty,val,2790,0.8342523,clean/Imgclean_740_0.jpg,clean,False,0.16,0.0,0.0,0.4,0.0,0.4,0.0,0.6,0.0,0.0,0.2,Q1 least similar
+dusty/dustyImgdirty_450_1.jpg,dusty,val,2802,0.9443488,clean/Imgclean_826_0.jpg,clean,False,0.94,1.0,1.0,0.8,1.0,1.0,1.0,0.6,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_455_1.jpg,dusty,val,2807,0.9148764,clean/Imgclean_610_0.jpg,clean,False,0.6,0.6,1.0,0.4,0.4,0.8,0.4,0.6,0.0,0.8,1.0,Q2
+dusty/dustyImgdirty_45_1.jpg,dusty,val,2790,0.8342523,clean/Imgclean_740_0.jpg,clean,False,0.16,0.0,0.0,0.4,0.0,0.4,0.0,0.6,0.0,0.0,0.2,Q1 least similar
+dusty/dustyImgdirty_465_1.jpg,dusty,val,2818,0.89886206,dusty/dustyImgdirty_466_1.jpg,dusty,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_471_1.jpg,dusty,val,2825,0.946488,clean/Imgclean_984_0.jpg,clean,False,0.5,0.0,0.8,0.0,0.4,0.8,0.6,0.4,0.6,0.8,0.6,Q3
+dusty/dustyImgdirty_47_1.jpg,dusty,val,2790,0.8342523,clean/Imgclean_740_0.jpg,clean,False,0.16,0.0,0.0,0.4,0.0,0.4,0.0,0.6,0.0,0.0,0.2,Q1 least similar
+dusty/dustyImgdirty_481_1.jpg,dusty,val,2836,0.7847626,dusty/dustyImgdirty_595_1.jpg,dusty,True,0.9,0.8,1.0,1.0,0.8,1.0,0.8,0.6,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_487_1.jpg,dusty,val,2842,0.8837561,clean/Imgclean_607_0.jpg,clean,False,0.94,0.8,1.0,0.8,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_488_1.jpg,dusty,val,2843,0.94631284,dusty/dustyImgdirty_493_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_494_1.jpg,dusty,val,2850,0.92899495,dusty/dustyImgdirty_901_1.jpg,dusty,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_496_1.jpg,dusty,val,2850,0.92899495,dusty/dustyImgdirty_901_1.jpg,dusty,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_513_1.jpg,dusty,val,2872,0.8250481,dusty/dustyImgdirty_226_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_514_1.jpg,dusty,val,2873,0.9412735,clean/Imgclean_920_0.jpg,clean,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_533_1.jpg,dusty,val,2894,0.9148657,dusty/dustyImgdirty_336_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_550_1.jpg,dusty,val,2913,0.95544755,clean/Imgclean_937_0.jpg,clean,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_555_1.jpg,dusty,val,2918,0.9151824,dusty/dustyImgdirty_553_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_561_1.jpg,dusty,val,2925,0.9473625,clean/Imgclean_844_0.jpg,clean,False,0.8,0.2,0.6,0.6,0.8,1.0,0.8,1.0,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_566_1.jpg,dusty,val,2930,0.86809254,dusty/dustyImgdirty_310_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_567_1.jpg,dusty,val,2931,0.9300517,clean/Imgclean_1330_0.jpg,clean,False,0.78,0.4,0.8,1.0,0.8,1.0,1.0,0.2,0.6,1.0,1.0,Q3
+dusty/dustyImgdirty_571_1.jpg,dusty,val,2936,0.83573854,dusty/dustyImgdirty_558_1.jpg,dusty,True,0.58,0.6,0.6,0.6,1.0,0.8,0.2,0.6,0.0,0.8,0.6,Q1 least similar
+dusty/dustyImgdirty_574_1.jpg,dusty,val,2939,0.8656811,dusty/dustyImgdirty_298_1.jpg,dusty,True,0.64,0.8,1.0,0.8,1.0,0.6,0.4,0.8,0.2,0.2,0.6,Q2
+dusty/dustyImgdirty_575_1.jpg,dusty,val,2940,0.89923674,dusty/dustyImgdirty_510_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_582_1.jpg,dusty,val,2948,0.9502745,dusty/dustyImgdirty_391_1.jpg,dusty,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_584_1.jpg,dusty,val,2950,0.88084143,dusty/dustyImgdirty_580_1.jpg,dusty,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_587_1.jpg,dusty,val,2953,0.9168713,dusty/dustyImgdirty_402_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_589_1.jpg,dusty,val,2955,0.87307733,clean/Imgclean_868_0.jpg,clean,False,0.46,0.4,0.4,0.4,0.6,0.8,0.6,0.2,0.2,0.6,0.4,Q2
+dusty/dustyImgdirty_590_1.jpg,dusty,val,2957,0.9638097,dusty/dustyImgdirty_484_1.jpg,dusty,True,0.94,1.0,1.0,1.0,1.0,1.0,1.0,0.6,0.8,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_597_1.jpg,dusty,val,2964,0.8912594,clean/Imgclean_1163_0.jpg,clean,False,0.26,0.2,0.0,0.4,0.2,0.4,0.2,0.6,0.0,0.2,0.4,Q2
+dusty/dustyImgdirty_598_1.jpg,dusty,val,2965,0.9596749,clean/Imgclean_971_0.jpg,clean,False,0.72,0.8,0.4,0.8,0.4,0.8,0.8,0.6,0.6,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_600_1.jpg,dusty,val,2969,0.9598041,clean/Imgclean_976_0.jpg,clean,False,0.44,0.0,0.6,0.8,0.0,0.8,0.6,0.6,0.0,0.8,0.2,Q4 most similar
+dusty/dustyImgdirty_601_1.jpg,dusty,val,2970,0.83624756,dusty/dustyImgdirty_568_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_616_1.jpg,dusty,val,2986,0.89938027,clean/Imgclean_741_0.jpg,clean,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_621_1.jpg,dusty,val,2992,0.7683905,clean/Imgclean_889_0.jpg,clean,False,0.92,1.0,1.0,1.0,1.0,1.0,1.0,0.2,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_622_1.jpg,dusty,val,2993,0.9248337,clean/Imgclean_987_0.jpg,clean,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_626_1.jpg,dusty,val,2997,0.9717473,dusty/dustyImgdirty_827_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_630_1.jpg,dusty,val,3002,0.7677557,clean/Imgclean_592_0.jpg,clean,False,0.96,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_631_1.jpg,dusty,val,3003,0.57372224,clean/clean20210922_094943.jpg,clean,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_635_1.jpg,dusty,val,3007,0.9451362,clean/Imgclean_1481_0.jpg,clean,False,0.28,0.0,0.2,0.2,0.4,0.2,0.2,0.4,0.8,0.2,0.2,Q3
+dusty/dustyImgdirty_637_1.jpg,dusty,val,3009,0.8141173,dusty/dustyImgdirty_624_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_642_1.jpg,dusty,val,3015,0.923142,dusty/dustyImgdirty_646_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_644_1.jpg,dusty,val,3017,0.9489229,dusty/dustyImgdirty_910_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_645_1.jpg,dusty,val,3018,0.84575635,clean/Imgclean_1327_0.jpg,clean,False,0.3,0.6,0.0,0.6,0.2,0.0,0.0,0.8,0.8,0.0,0.0,Q1 least similar
+dusty/dustyImgdirty_649_1.jpg,dusty,val,3022,0.95022225,clean/Imgclean_1113_0.jpg,clean,False,0.76,0.6,0.8,1.0,1.0,0.8,0.8,0.6,0.0,1.0,1.0,Q3
+dusty/dustyImgdirty_661_1.jpg,dusty,val,3036,0.8240099,dusty/dustyImgdirty_417_1.jpg,dusty,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_665_1.jpg,dusty,val,3040,0.68996173,dusty/dustyImgdirty_288_1.jpg,dusty,True,0.76,1.0,1.0,0.8,0.4,0.4,0.8,0.8,0.8,0.6,1.0,Q1 least similar
+dusty/dustyImgdirty_690_1.jpg,dusty,val,3068,0.9188358,dusty/dustyImgdirty_52_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_691_1.jpg,dusty,val,3068,0.9188358,dusty/dustyImgdirty_52_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_694_1.jpg,dusty,val,3068,0.9188358,dusty/dustyImgdirty_52_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_696_1.jpg,dusty,val,3074,0.8399677,dusty/dustyImgdirty_41_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_699_1.jpg,dusty,val,3074,0.8399677,dusty/dustyImgdirty_41_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_6_1.jpg,dusty,val,3074,0.8399677,dusty/dustyImgdirty_41_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_702_1.jpg,dusty,val,3082,0.9745093,dusty/dustyImgdirty_1022_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_703_1.jpg,dusty,val,3083,0.9709555,dusty/dustyImgdirty_1023_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_705_1.jpg,dusty,val,2353,0.8586503,dusty/dustyImgdirty_41_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_726_1.jpg,dusty,val,3017,0.9489229,dusty/dustyImgdirty_910_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_727_1.jpg,dusty,val,3109,0.92198604,dusty/dustyImgdirty_720_1.jpg,dusty,True,0.94,0.8,1.0,0.8,1.0,1.0,1.0,0.8,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_734_1.jpg,dusty,val,3117,0.92060673,dusty/dustyImgdirty_231_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_735_1.jpg,dusty,val,3118,0.8448332,dusty/dusty20210916_130947(0)_116_11zon.jpg,dusty,True,0.34,0.0,0.2,0.2,0.2,0.4,0.4,0.6,1.0,0.2,0.2,Q1 least similar
+dusty/dustyImgdirty_737_1.jpg,dusty,val,3120,0.8172084,dusty/dustyImgdirty_731_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_73_1.jpg,dusty,val,3123,0.91295093,clean/Imgclean_844_0.jpg,clean,False,0.58,0.0,0.2,0.8,1.0,0.8,0.6,0.4,1.0,0.6,0.4,Q2
+dusty/dustyImgdirty_74_1.jpg,dusty,val,3134,0.7703694,clean/Imgclean_1450_0.jpg,clean,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Q1 least similar
+dusty/dustyImgdirty_750_1.jpg,dusty,val,2353,0.8586503,dusty/dustyImgdirty_41_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_754_1.jpg,dusty,val,3139,0.9095521,dusty/dustyImgdirty_531_1.jpg,dusty,True,0.98,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,Q2
+dusty/dustyImgdirty_773_1.jpg,dusty,val,3160,0.90674275,dusty/dustyImgdirty_824_1.jpg,dusty,True,0.92,1.0,1.0,1.0,1.0,0.8,1.0,0.4,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_789_1.jpg,dusty,val,3177,0.8798778,dusty/dustyImgdirty_372_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_799_1.jpg,dusty,val,3188,0.58944845,dusty/dustyImgdirty_330_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_79_1.jpg,dusty,val,3189,0.90740407,clean/Imgclean_1148_0.jpg,clean,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_7_1.jpg,dusty,val,3190,0.8908128,dusty/dustyImgdirty_154_1.jpg,dusty,True,0.92,0.6,1.0,0.8,1.0,1.0,1.0,1.0,0.8,1.0,1.0,Q2
+dusty/dustyImgdirty_803_1.jpg,dusty,val,3194,0.9296474,dusty/dustyImgdirty_844_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q3
+dusty/dustyImgdirty_816_1.jpg,dusty,val,3208,0.8859276,dusty/dustyImgdirty_547_1.jpg,dusty,True,0.96,1.0,1.0,1.0,1.0,1.0,0.8,1.0,1.0,0.8,1.0,Q2
+dusty/dustyImgdirty_817_1.jpg,dusty,val,3068,0.91627425,dusty/dustyImgdirty_53_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_842_1.jpg,dusty,val,3237,0.9105086,clean/Imgclean_1133_0.jpg,clean,False,0.98,1.0,1.0,1.0,0.8,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_846_1.jpg,dusty,val,3241,0.8015554,dusty/dustyImgdirty_1031_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_860_1.jpg,dusty,val,3257,0.8374719,dusty/dustyImgdirty_976_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_868_1.jpg,dusty,val,3265,0.8346424,dusty/dustyImgdirty_731_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_86_1.jpg,dusty,val,3267,0.932736,dusty/dustyImgdirty_864_1.jpg,dusty,True,0.84,0.8,1.0,1.0,0.8,0.8,0.4,1.0,1.0,0.6,1.0,Q3
+dusty/dustyImgdirty_876_1.jpg,dusty,val,2456,0.6666228,dusty/dusty20210917_150114_93_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_880_1.jpg,dusty,val,3208,0.8877975,dusty/dustyImgdirty_547_1.jpg,dusty,True,0.96,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,0.8,1.0,Q2
+dusty/dustyImgdirty_885_1.jpg,dusty,val,2360,0.8456393,dusty/dustyImgdirty_499_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_891_1.jpg,dusty,val,2456,0.6666228,dusty/dusty20210917_150114_93_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_893_1.jpg,dusty,val,2443,0.69881827,dusty/dustyImgdirty_1055_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_898_1.jpg,dusty,val,3208,0.8877975,dusty/dustyImgdirty_547_1.jpg,dusty,True,0.96,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,0.8,1.0,Q2
+dusty/dustyImgdirty_8_1.jpg,dusty,val,3068,0.9188358,dusty/dustyImgdirty_52_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_906_1.jpg,dusty,val,3308,0.95578444,dusty/dustyImgdirty_655_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q4 most similar
+dusty/dustyImgdirty_907_1.jpg,dusty,val,3160,0.90674275,dusty/dustyImgdirty_824_1.jpg,dusty,True,0.92,1.0,1.0,1.0,1.0,0.8,1.0,0.4,1.0,1.0,1.0,Q2
+dusty/dustyImgdirty_91_1.jpg,dusty,val,2456,0.8352487,dusty/dusty20210916_130838_85_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_927_1.jpg,dusty,val,2443,0.69881827,dusty/dustyImgdirty_1055_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_928_1.jpg,dusty,val,2456,0.6666228,dusty/dusty20210917_150114_93_11zon.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_92_1.jpg,dusty,val,2375,0.6389276,clean/Imgclean_383_0.jpg,clean,False,0.74,0.6,0.8,0.8,0.8,0.6,0.8,0.6,1.0,0.8,0.6,Q1 least similar
+dusty/dustyImgdirty_931_1.jpg,dusty,val,3208,0.8877975,dusty/dustyImgdirty_547_1.jpg,dusty,True,0.96,1.0,1.0,1.0,1.0,0.8,1.0,1.0,1.0,0.8,1.0,Q2
+dusty/dustyImgdirty_954_1.jpg,dusty,val,2443,0.69881827,dusty/dustyImgdirty_1055_1.jpg,dusty,True,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Q1 least similar
+dusty/dustyImgdirty_98_1.jpg,dusty,val,3400,0.88106716,clean/Imgclean_958_0.jpg,clean,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Q2
+dusty/dustyImgdirty_9_1.jpg,dusty,val,3412,0.5254939,dusty/dustyImgdirty_853_1.jpg,dusty,True,0.62,0.8,0.6,0.6,0.8,0.0,0.2,1.0,1.0,0.8,0.4,Q1 least similar

@@ -1,0 +1,21 @@
+# ROUND 2 - placement: "attention in the middle, Mamba after" family
+m12-2-12        | --arch hybrid --schedule M12-A2-M12
+m12-3-12        | --arch hybrid --schedule M12-A3-M12
+m12-6-12        | --arch hybrid --schedule M12-A6-M12
+m10-4-14        | --arch hybrid --schedule M10-A4-M14
+m14-4-10        | --arch hybrid --schedule M14-A4-M10
+m8-2-8-2-8      | --arch hybrid --schedule M8-A2-M8-A2-M8
+m6-2x3-6        | --arch hybrid --schedule M6-A2-M6-A2-M6-A2-M6
+m12-4-12_mlp    | --arch hybrid --schedule M12-A4-M12 --mlp-ratio 4
+m12-4-12_3heads | --arch hybrid --schedule M12-A4-M12 --num-heads 3
+
+# ROUND 2 - training recipe on the current best hybrid
+m12-4-12_cos    | --arch hybrid --schedule M12-A4-M12 --sched cosine --lr 2e-4
+m12-4-12_bb03   | --arch hybrid --schedule M12-A4-M12 --backbone-lr-mult 0.3
+m12-4-12_ls     | --arch hybrid --schedule M12-A4-M12 --label-smoothing 0.1
+m12-4-12_strong | --arch hybrid --schedule M12-A4-M12 --aug strong
+m12-4-12_combo  | --arch hybrid --schedule M12-A4-M12 --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1 --aug strong --max-epochs 60 --patience 20
+
+# same improved recipe for the baselines (fairness: they get the same tuning)
+vim_tiny_combo  | --arch vim --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1 --aug strong --max-epochs 60 --patience 20
+deit_tiny_combo | --arch timm:deit_tiny_patch16_224 --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1 --aug strong --max-epochs 60 --patience 20

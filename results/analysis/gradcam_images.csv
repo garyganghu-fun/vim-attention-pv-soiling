@@ -1,0 +1,7 @@
+path,label,Hybrid_pred,Hybrid_prob,"Hybrid, mid. attention_pred","Hybrid, mid. attention_prob",Vim-Tiny_pred,Vim-Tiny_prob,DeiT-Tiny_pred,DeiT-Tiny_prob,ResNet-18_pred,ResNet-18_prob,ConvNeXt-Pico_pred,ConvNeXt-Pico_prob
+clean/clean20210919_151335(0).jpg,clean,clean,0.9329,clean,0.9329,clean,0.943,clean,0.9283,clean,0.9572,clean,0.9483
+clean/Imgclean_1144_0.jpg,clean,clean,0.6363,clean,0.6363,dusty,0.7365,dusty,0.8277,dusty,0.6601,dusty,0.646
+dusty/dustyImgdirty_634_1.jpg,dusty,dusty,0.9115,dusty,0.9115,dusty,0.9572,dusty,0.7022,dusty,0.8468,dusty,0.9376
+dusty/dustyImgdirty_312_1.jpg,dusty,dusty,0.973,dusty,0.973,dusty,0.9657,dusty,0.9634,dusty,0.9683,dusty,0.9363
+dusty/dustyImgdirty_208_1.jpg,dusty,clean,0.6569,clean,0.6569,clean,0.6863,clean,0.6527,clean,0.8143,dusty,0.8268
+clean/Imgclean_8_0.jpg,clean,dusty,0.676,dusty,0.676,clean,0.6337,dusty,0.5874,dusty,0.5042,dusty,0.6328

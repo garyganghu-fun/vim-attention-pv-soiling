@@ -1,0 +1,4 @@
+convnext_pico_t   | --arch timm:convnext_pico --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1
+convnext_femto_t  | --arch timm:convnext_femto --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1
+resnet18_t        | --arch timm:resnet18 --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1
+mobilenetv3_l_t   | --arch timm:mobilenetv3_large_100 --sched cosine --lr 2e-4 --backbone-lr-mult 0.3 --label-smoothing 0.1

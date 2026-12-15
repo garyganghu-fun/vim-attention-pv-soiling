@@ -1,0 +1,9 @@
+# STAGE 2 - CONFIRMATION: 3 seeds, val + test
+vim_tiny          | --arch vim
+deit_tiny         | --arch timm:deit_tiny_patch16_224
+convnext_tiny     | --arch timm:convnext_tiny
+resnet50          | --arch timm:resnet50
+s12-2-12-2        | --arch hybrid --schedule M12-A2-M12-A2
+mid_12-4-12       | --arch hybrid --schedule M12-A4-M12
+s8-1x3            | --arch hybrid --schedule M8-A1-M8-A1-M8-A1
+s12-2-12-2_3heads | --arch hybrid --schedule M12-A2-M12-A2 --num-heads 3

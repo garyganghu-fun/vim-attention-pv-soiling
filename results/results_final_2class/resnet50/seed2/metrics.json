@@ -1,0 +1,110 @@
+{
+ "run_name": "resnet50",
+ "seed": 2,
+ "args": {
+  "data_dir": "data/data2c",
+  "split_csv": "splits/splits_2class.csv",
+  "legacy_split": false,
+  "aug": "basic",
+  "batch_size": 32,
+  "workers": 8,
+  "arch": "timm:resnet50",
+  "vim_dir": "third_party/Vim/vim",
+  "vim_ckpt": "checkpoints/vim_t_midclstok_76p1acc.pth",
+  "schedule": "M12-A2-M12-A2",
+  "mode": "insert",
+  "num_heads": 8,
+  "attn_drop": 0.2,
+  "mlp_ratio": 0.0,
+  "attn_init": "zero",
+  "ls_init": 0.1,
+  "cls_pos": "middle",
+  "pool": "mean",
+  "norm_after_tail_attn": false,
+  "head_drop": 0.2,
+  "lr": 0.0001,
+  "backbone_lr_mult": 0.1,
+  "weight_decay": 0.05,
+  "freeze_epochs": 3,
+  "sched": "none",
+  "warmup_epochs": 2,
+  "label_smoothing": 0.0,
+  "class_weights": "auto",
+  "max_epochs": 45,
+  "patience": 15,
+  "monitor": "val_loss",
+  "precision": "16-mixed",
+  "seed": 2,
+  "out_dir": "results_final_2class",
+  "run_name": "resnet50",
+  "no_throughput": false,
+  "no_test": false
+ },
+ "classes": [
+  "clean",
+  "dusty"
+ ],
+ "params_M": 23.51213,
+ "best_epoch": 14,
+ "epochs_run": 30,
+ "train_time_s": 622.687103509903,
+ "val": {
+  "acc": 0.8698224852071006,
+  "macro_f1": 0.8652898550724637,
+  "per_class": {
+   "clean": {
+    "precision": 0.8841059602649006,
+    "recall": 0.8959731543624161,
+    "f1": 0.89,
+    "support": 298
+   },
+   "dusty": {
+    "precision": 0.848780487804878,
+    "recall": 0.8325358851674641,
+    "f1": 0.8405797101449275,
+    "support": 209
+   }
+  },
+  "confusion_matrix": [
+   [
+    267,
+    31
+   ],
+   [
+    35,
+    174
+   ]
+  ],
+  "n": 507
+ },
+ "test": {
+  "acc": 0.873767258382643,
+  "macro_f1": 0.8704608604004982,
+  "per_class": {
+   "clean": {
+    "precision": 0.903448275862069,
+    "recall": 0.8791946308724832,
+    "f1": 0.891156462585034,
+    "support": 298
+   },
+   "dusty": {
+    "precision": 0.8341013824884793,
+    "recall": 0.8660287081339713,
+    "f1": 0.8497652582159625,
+    "support": 209
+   }
+  },
+  "confusion_matrix": [
+   [
+    262,
+    36
+   ],
+   [
+    28,
+    181
+   ]
+  ],
+  "n": 507
+ },
+ "throughput_img_s": 1219.2888179093684
+}

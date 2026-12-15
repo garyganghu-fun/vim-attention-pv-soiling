@@ -1,0 +1,24 @@
+# environment and third-party code (recreated by setup_env.sh)
+.venv/
+third_party/
+__pycache__/
+*.pyc
+
+# images, checkpoints and large intermediate files
+data/*/
+checkpoints/
+*.ckpt
+*.pth
+*.npz
+splits/dup_check/
+
+# training logs (metrics.json, predictions and train_log.csv are kept)
+results/**/tb/
+results/**/csv/
+lightning_logs/
+
+# figures can contain dataset images (Grad-CAM, contact sheets); regenerate locally
+figures/
+
+*.log
+.DS_Store

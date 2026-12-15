@@ -1,0 +1,81 @@
+{
+ "run_name": "m6-2x3-6",
+ "seed": 0,
+ "args": {
+  "data_dir": "data/data2c",
+  "split_csv": "splits/splits_2class.csv",
+  "legacy_split": false,
+  "aug": "basic",
+  "batch_size": 32,
+  "workers": 8,
+  "arch": "hybrid",
+  "vim_dir": "third_party/Vim/vim",
+  "vim_ckpt": "checkpoints/vim_t_midclstok_76p1acc.pth",
+  "schedule": "M6-A2-M6-A2-M6-A2-M6",
+  "mode": "insert",
+  "num_heads": 8,
+  "attn_drop": 0.2,
+  "mlp_ratio": 0.0,
+  "attn_init": "zero",
+  "ls_init": 0.1,
+  "cls_pos": "middle",
+  "pool": "mean",
+  "norm_after_tail_attn": false,
+  "head_drop": 0.2,
+  "lr": 0.0001,
+  "backbone_lr_mult": 0.1,
+  "weight_decay": 0.05,
+  "freeze_epochs": 3,
+  "sched": "none",
+  "warmup_epochs": 2,
+  "label_smoothing": 0.0,
+  "class_weights": "auto",
+  "max_epochs": 45,
+  "patience": 15,
+  "monitor": "val_loss",
+  "precision": "16-mixed",
+  "seed": 0,
+  "out_dir": "results_screen_2class",
+  "run_name": "m6-2x3-6",
+  "no_throughput": false,
+  "no_test": true
+ },
+ "classes": [
+  "clean",
+  "dusty"
+ ],
+ "params_M": 7.847042,
+ "best_epoch": 5,
+ "epochs_run": 21,
+ "train_time_s": 379.771192073822,
+ "val": {
+  "acc": 0.893491124260355,
+  "macro_f1": 0.8908408025262352,
+  "per_class": {
+   "clean": {
+    "precision": 0.9236111111111112,
+    "recall": 0.8926174496644296,
+    "f1": 0.9078498293515358,
+    "support": 298
+   },
+   "dusty": {
+    "precision": 0.8538812785388128,
+    "recall": 0.8947368421052632,
+    "f1": 0.8738317757009346,
+    "support": 209
+   }
+  },
+  "confusion_matrix": [
+   [
+    266,
+    32
+   ],
+   [
+    22,
+    187
+   ]
+  ],
+  "n": 507
+ },
+ "throughput_img_s": 1013.6474000080558
+}

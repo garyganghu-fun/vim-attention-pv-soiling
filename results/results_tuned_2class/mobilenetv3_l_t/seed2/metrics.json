@@ -1,0 +1,110 @@
+{
+ "run_name": "mobilenetv3_l_t",
+ "seed": 2,
+ "args": {
+  "data_dir": "data/data2c",
+  "split_csv": "splits/splits_2class.csv",
+  "legacy_split": false,
+  "aug": "basic",
+  "batch_size": 32,
+  "workers": 8,
+  "arch": "timm:mobilenetv3_large_100",
+  "vim_dir": "third_party/Vim/vim",
+  "vim_ckpt": "checkpoints/vim_t_midclstok_76p1acc.pth",
+  "schedule": "M12-A2-M12-A2",
+  "mode": "insert",
+  "num_heads": 8,
+  "attn_drop": 0.2,
+  "mlp_ratio": 0.0,
+  "attn_init": "zero",
+  "ls_init": 0.1,
+  "cls_pos": "middle",
+  "pool": "mean",
+  "norm_after_tail_attn": false,
+  "head_drop": 0.2,
+  "lr": 0.0002,
+  "backbone_lr_mult": 0.3,
+  "weight_decay": 0.05,
+  "freeze_epochs": 3,
+  "sched": "cosine",
+  "warmup_epochs": 2,
+  "label_smoothing": 0.1,
+  "class_weights": "auto",
+  "max_epochs": 45,
+  "patience": 15,
+  "monitor": "val_loss",
+  "precision": "16-mixed",
+  "seed": 2,
+  "out_dir": "results_tuned_2class",
+  "run_name": "mobilenetv3_l_t",
+  "no_throughput": false,
+  "no_test": false
+ },
+ "classes": [
+  "clean",
+  "dusty"
+ ],
+ "params_M": 4.204594,
+ "best_epoch": 30,
+ "epochs_run": 45,
+ "train_time_s": 755.9763383865356,
+ "val": {
+  "acc": 0.863905325443787,
+  "macro_f1": 0.8598735044241408,
+  "per_class": {
+   "clean": {
+    "precision": 0.888135593220339,
+    "recall": 0.8791946308724832,
+    "f1": 0.8836424957841484,
+    "support": 298
+   },
+   "dusty": {
+    "precision": 0.8301886792452831,
+    "recall": 0.8421052631578947,
+    "f1": 0.836104513064133,
+    "support": 209
+   }
+  },
+  "confusion_matrix": [
+   [
+    262,
+    36
+   ],
+   [
+    33,
+    176
+   ]
+  ],
+  "n": 507
+ },
+ "test": {
+  "acc": 0.8441814595660749,
+  "macro_f1": 0.8402028334443784,
+  "per_class": {
+   "clean": {
+    "precision": 0.8788927335640139,
+    "recall": 0.8523489932885906,
+    "f1": 0.8654173764906303,
+    "support": 298
+   },
+   "dusty": {
+    "precision": 0.7981651376146789,
+    "recall": 0.8325358851674641,
+    "f1": 0.8149882903981265,
+    "support": 209
+   }
+  },
+  "confusion_matrix": [
+   [
+    254,
+    44
+   ],
+   [
+    35,
+    174
+   ]
+  ],
+  "n": 507
+ },
+ "throughput_img_s": 4857.11267953925
+}
