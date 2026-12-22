@@ -3,7 +3,7 @@
 Code, data splits and results for the paper
 
 > **Evaluating Vision Mamba and Attention-Augmented Mamba Models for Solar Panel Soiling Classification: A Comparison with CNNs and Transformers.**
-> *Authors.* Submitted to *Mathematics* (MDPI), 2026.
+> Manuscript submitted to *Mathematics* (MDPI), 2026. The full citation will be added on publication.
 
 The repository contains everything needed to reproduce the tables and figures: the model code
 (Vim-Tiny with inserted, zero-initialised self-attention blocks), the training and evaluation
@@ -18,7 +18,7 @@ src/models.py            Vim loader, Vim-attention hybrid (schedule notation, e.
 src/data.py              data loading from a split file, augmentation
 train.py                 train one configuration with one seed; evaluates the best checkpoint
 run_ablation.sh          all configurations of a config file x seeds, then summarize.py
-summarize.py             mean ± s.d. over seeds  ->  <results>/summary.{csv,md}
+summarize.py             mean Â± s.d. over seeds  ->  <results>/summary.{csv,md}
 configs/                 the configuration files used in the paper (one line per model)
 make_split.py            perceptual-hash duplicate groups + duplicate-aware 70/15/15 split
 make_scene_split.py      DINOv2 scene clustering + scene-aware split (robustness analysis)
@@ -124,23 +124,23 @@ predictions without retraining. Finished runs are skipped by `run_ablation.sh`, 
 rename a results folder to retrain it. The Mamba kernels are not bit-wise deterministic, so
 retrained numbers can differ slightly from the included ones.
 
-## Results (mean ± s.d. over five seeds, common training recipe)
+## Results (mean Â± s.d. over five seeds, common training recipe)
 
 Sorted by test accuracy. Models were compared and the hybrid configuration was selected on the
 **validation** subset; the test subset was used once, for the final numbers.
 
 | Model | Params (M) | Val accuracy (%) | Test accuracy (%) |
 |---|---|---|---|
-| ConvNeXt-Pico | 8.53 | 89.63 ± 1.18 | 91.99 ± 1.03 |
-| ConvNeXt-Tiny | 27.82 | 90.77 ± 0.65 | 91.95 ± 1.40 |
-| Vim + attention, M12-A4-M12 | 7.55 | 89.74 ± 0.86 | 90.22 ± 1.45 |
-| **Vim + attention, M12-A2-M12-A2** (selected on validation) | 7.55 | **90.81 ± 0.69** | 89.86 ± 0.84 |
-| ConvNeXt-Femto | 4.83 | 89.35 ± 1.51 | 89.70 ± 0.65 |
-| DeiT-Tiny | 5.52 | 89.78 ± 0.77 | 89.43 ± 1.49 |
-| Vim + attention, M12-A4-M12, MLP | 8.73 | 90.73 ± 0.91 | 89.07 ± 0.91 |
-| Vim-Tiny | 6.96 | 89.94 ± 0.83 | 88.76 ± 0.61 |
-| ResNet-18 | 11.18 | 86.59 ± 1.03 | 87.85 ± 1.17 |
-| MobileNetV3-Large | 4.20 | 85.56 ± 1.69 | 84.89 ± 0.57 |
+| ConvNeXt-Pico | 8.53 | 89.63 Â± 1.18 | 91.99 Â± 1.03 |
+| ConvNeXt-Tiny | 27.82 | 90.77 Â± 0.65 | 91.95 Â± 1.40 |
+| Vim + attention, M12-A4-M12 | 7.55 | 89.74 Â± 0.86 | 90.22 Â± 1.45 |
+| **Vim + attention, M12-A2-M12-A2** (selected on validation) | 7.55 | **90.81 Â± 0.69** | 89.86 Â± 0.84 |
+| ConvNeXt-Femto | 4.83 | 89.35 Â± 1.51 | 89.70 Â± 0.65 |
+| DeiT-Tiny | 5.52 | 89.78 Â± 0.77 | 89.43 Â± 1.49 |
+| Vim + attention, M12-A4-M12, MLP | 8.73 | 90.73 Â± 0.91 | 89.07 Â± 0.91 |
+| Vim-Tiny | 6.96 | 89.94 Â± 0.83 | 88.76 Â± 0.61 |
+| ResNet-18 | 11.18 | 86.59 Â± 1.03 | 87.85 Â± 1.17 |
+| MobileNetV3-Large | 4.20 | 85.56 Â± 1.69 | 84.89 Â± 0.57 |
 
 The Vim-attention hybrids with attention after layer 12 (M12-A2-M12-A2 and M12-A4-M12) do not
 differ significantly (pooled validation and test: +0.36 points, p = 0.33). The finding is the
